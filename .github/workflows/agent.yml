@@ -1,0 +1,42 @@
+name: SEO Agent
+on:
+  schedule:
+    - cron: "30 2 * * 1"   # Mondays 8:00 AM India time
+  workflow_dispatch:
+  issues:
+    types: [opened]
+permissions:
+  contents: write
+  issues: write
+  pages: write
+  id-token: write
+concurrency: seo-agent
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment:
+      name: github-pages
+    steps:
+      - uses: actions/checkout@v5
+      - run: python agent.py
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ONE_SITE: ${{ github.event.issue.title }}
+      - if: github.event_name == 'issues'
+        run: gh issue comment ${{ github.event.issue.number }} --repo ${{ github.repository }} --body-file comment.md
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - if: github.event_name != 'issues'
+        run: |
+          git config user.name seo-agent
+          git config user.email seo-agent@users.noreply.github.com
+          git add docs
+          git commit -m "New SEO reports" || exit 0
+          git push
+      - if: github.event_name != 'issues'
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: docs
+      - if: github.event_name != 'issues'
+        uses: actions/deploy-pages@v4
