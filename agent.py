@@ -6,7 +6,19 @@ from urllib.parse import urljoin, urlparse
 
 KEY = "".join(os.environ.get("GEMINI_API_KEY", "").split())
 MODEL = os.environ.get("MODEL") or "gemini-3.5-flash-lite"
-MAX_PAGES = 60
+MAX_PAGES = 2000 if os.environ.get("ONE_SITE") else 60
+FIXES = {"status": "Restore the page or 301 redirect it to the closest live page, then update internal links to it.",
+ "noindex": "If this page should rank, remove noindex from the robots meta tag and request indexing in Search Console.",
+ "Title missing": "Add a unique <title> in <head>, up to 60 characters, with the main keyword first.",
+ "Title over": "Shorten the <title> to 60 characters or fewer, keeping the main keyword first.",
+ "Duplicate title": "Write a unique <title> that describes only this page.",
+ "Meta description missing": "Add <meta name=\"description\" content=\"...\"> up to 155 characters with a clear call to action.",
+ "Duplicate meta": "Write a unique meta description for this page.",
+ "H1": "Keep exactly one <h1> stating the page topic; change any others to <h2>.",
+ "Canonical": "Add <link rel=\"canonical\" href=\"THIS PAGE URL\"> in <head>, using the exact URL listed.",
+ "Thin": "Review the page. Add useful content, or merge and 301 redirect it if it has no search purpose.",
+ "alt": "Add descriptive alt text to content images; use alt=\"\" for decorative ones.",
+ "schema": "Add JSON-LD schema that matches the visible content of the page type."}
 QUOTA_OVER = False
 
 def fetch(url):
@@ -84,7 +96,7 @@ def check(pages):
     titles = [p["title"] for p in pages]
     descs = [p["description"] for p in pages]
     rows = []
-    def add(p, level, issue): rows.append({"priority": level, "issue": issue, "url": p["url"]})
+    def add(p, level, issue): rows.append({"priority": level, "issue": issue, "url": p["url"], "developer_fix": next((v for k, v in FIXES.items() if k in issue), "")})
     for p in pages:
         if p["status"] != 200: add(p, "High", f"Page returns status {p['status']}"); continue
         if "noindex" in p["robots"].lower(): add(p, "High", "Set to noindex")
@@ -151,6 +163,10 @@ STYLE = ("<meta charset=utf-8><meta name=viewport content='width=device-width,in
          "table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid #e3e7f0;padding:8px;text-align:left;vertical-align:top}"
          "summary{font-weight:700;cursor:pointer}.n{font-size:40px;font-weight:700;color:#2747d6}</style>")
 
+BOX = """<div class=c><h3>Audit any website</h3><input id=u size=40 placeholder="https://example.com">
+<button onclick="if(u.value)open('https://github.com/'+location.hostname.split('.')[0]+'/'+location.pathname.split('/')[1]+'/issues/new?title='+encodeURIComponent(u.value))">Run audit</button>
+<p>On the next screen click Create. <a href=screaming-frog.html>Or upload a Screaming Frog export</a></div>"""
+
 def table(rows):
     if not rows: return "<p>Nothing to show.</p>"
     cols = list(dict.fromkeys(k for r in rows for k in r))
@@ -163,33 +179,28 @@ def main():
     os.makedirs("docs", exist_ok=True)
     try: history = json.load(open("docs/history.json"))
     except Exception: history = {}
-    cards, keep = "", {"index.html", "history.json"}
     for site in sites:
         if not site.startswith("http"): site = "https://" + site
         name = host(site)
         print("Auditing", name, flush=True)
         pages, issues, score, sections = audit(site)
         high = sum(r["priority"] == "High" for r in issues)
-        if one:
-            top = "\n".join(f"- {r['priority']}: {r['issue']} ({r['url']})" for r in issues[:30])
-            open("comment.md", "w").write(f"## {name}: {score}/100, {len(pages)} pages checked\n{top}")
-            return
         old = history.get(name, [])
         change = f"{score - old[-1]['score']:+d} since last run" if old else "first run"
         history[name] = (old + [{"date": str(datetime.date.today()), "score": score}])[-52:]
         with open(f"docs/{name}.csv", "w", newline="", encoding="utf-8-sig") as f:
-            w = csv.writer(f); w.writerow(["priority", "issue", "url"])
+            w = csv.writer(f); w.writerow(["priority", "issue", "url", "developer_fix"])
             for r in issues: w.writerow(["'" + v if v[:1] in "=+-@" else v for v in r.values()])
         head = f"<div class=c><div class=n>{score}/100</div>{len(pages)} pages · {len(issues)} issues · {high} high · {change}</div>"
         blocks = "".join(f"<details class=c open><summary>{E(k)}</summary>{table(v)}</details>" for k, v in sections.items())
         open(f"docs/{name}.html", "w").write(f"{STYLE}<p><a href=index.html>← All sites</a><h1>{E(name)}</h1>{head}"
             f"<p><a href='{E(name)}.csv'>Download all issues (CSV)</a>{blocks}<details class=c><summary>All issues</summary>{table(issues)}</details>")
-        cards += f"<div class=c><h2><a href='{E(name)}.html'>{E(name)}</a></h2>{head}</div>"
-        keep |= {f"{name}.html", f"{name}.csv"}
-    for f in os.listdir("docs"):
-        if f not in keep: os.remove("docs/" + f)
+        if one:
+            repo = os.environ["GITHUB_REPOSITORY"].split("/")
+            open("comment.md", "w").write(f"Done: {score}/100, {len(pages)} pages. Report (live in a minute): https://{repo[0]}.github.io/{repo[1]}/{name}.html")
     json.dump(history, open("docs/history.json", "w"))
-    open("docs/index.html", "w").write(f"{STYLE}<h1>SEO Command Centre</h1><p>Updated {datetime.date.today()}{cards}")
+    open("docs/index.html", "w").write(f"{STYLE}<h1>SEO Command Centre</h1><p>Updated {datetime.date.today()}" + BOX + "".join(
+        f"<div class=c><a href='{E(n)}.html'>{E(n)}</a> · {h[-1]['score']}/100 · {h[-1]['date']}</div>" for n, h in history.items() if os.path.exists(f"docs/{n}.html")))
 
 if __name__ == "__main__":
     main()
