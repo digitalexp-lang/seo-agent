@@ -1,0 +1,33 @@
+<!doctype html><meta charset=utf-8><title>Screaming Frog → Developer Fixes</title>
+<style>body{font:14px system-ui;margin:20px}td,th{border:1px solid #ccc;padding:6px;text-align:left;vertical-align:top}table{border-collapse:collapse;margin-top:12px}</style>
+<h1>Screaming Frog → Developer Fixes</h1>
+<p>Upload <b>internal_html.csv</b> (Internal tab → filter HTML → Export). The file stays in your browser.
+<p><input type=file id=f accept=.csv> <button id=d disabled>Download developer sheet</button><p id=s><table id=t></table>
+<script>
+function parse(x){const R=[];let r=[],c='',q=0;x=x.replace(/^\uFEFF/,'');for(let i=0;i<x.length;i++){const h=x[i];
+if(q){if(h=='"'){if(x[i+1]=='"'){c+='"';i++}else q=0}else c+=h}else if(h=='"')q=1;else if(h==','){r.push(c);c=''}
+else if(h=='\n'){r.push(c.replace(/\r$/,''));R.push(r);r=[];c=''}else c+=h}if(c||r.length){r.push(c);R.push(r)}return R}
+function audit(x){const R=parse(x),H=R.shift(),P=R.map(r=>Object.fromEntries(H.map((h,i)=>[h,r[i]||''])));
+const count=k=>P.reduce((m,p)=>{if(p[k]&&p.Indexability!='Non-Indexable')m[p[k]]=(m[p[k]]||0)+1;return m},{});
+const T=count('Title 1'),M=count('Meta Description 1'),out=[];
+for(const p of P){const u=p.Address,add=(pr,issue,cur,fix)=>out.push([pr,issue,u,cur,fix]),code=+p['Status Code'];
+if(code>=300&&code<400){add('Medium','Redirect '+code,p['Redirect URL'],'Change internal links to point directly to '+p['Redirect URL']);continue}
+if(code!=200){add('High','Status '+(code||'no response'),'','Restore the page or 301 redirect it to the closest live page; update internal links.');continue}
+if(p.Indexability=='Non-Indexable'){add('High','Non-indexable',p['Indexability Status'],'Confirm this is intended. If the page should rank, remove the cause shown in Current value.');continue}
+const t=p['Title 1'],m=p['Meta Description 1'],h=p['H1-1'],c=p['Canonical Link Element 1'];
+if(!t)add('High','Title missing','','Add a unique <title>. Draft: '+(h||'[page topic]').slice(0,45)+' | [Brand]');
+else{if(t.length>60)add('Low','Title too long',t,'Shorten to 60 characters or fewer, keyword first.');if(T[t]>1)add('Medium','Duplicate title',t,'Write a title unique to this page.')}
+if(!m)add('Medium','Meta description missing','','Add a meta description of up to 155 characters about '+(h||'this page')+'.');
+else{if(m.length>155)add('Low','Meta description too long',m,'Shorten to 155 characters or fewer.');if(M[m]>1)add('Medium','Duplicate meta description',m,'Write a unique description.')}
+if(!h)add('Medium','H1 missing','','Add one <h1> stating the page topic.');
+if(p['H1-2'])add('Low','Multiple H1',p['H1-2'],'Keep one <h1>; change this one to <h2>.');
+if(!c)add('Medium','Canonical missing','','Add <link rel="canonical" href="'+u+'">');
+if(+p['Word Count']<300)add('Low','Low word count',p['Word Count'],'Review: expand with useful content, or merge and redirect.')}
+return out.sort((a,b)=>['High','Medium','Low'].indexOf(a[0])-['High','Medium','Low'].indexOf(b[0]))}
+if(typeof document!='undefined'){let rows=[];const head=['Priority','Issue','URL','Current value','Developer fix'];
+f.onchange=async()=>{const x=await f.files[0].text();if(!x.includes('Status Code')){s.textContent='Wrong file: export internal_html.csv';return}
+rows=audit(x);s.textContent=rows.length+' issues found';d.disabled=false;t.textContent='';
+for(const r of [head,...rows]){const tr=t.insertRow();for(const v of r)tr.insertCell().textContent=v}};
+d.onclick=()=>{const q=v=>'"'+String(/^[=+\-@]/.test(v)?"'"+v:v).replace(/"/g,'""')+'"';
+const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\uFEFF'+[head,...rows].map(r=>r.map(q).join(',')).join('\r\n')],{type:'text/csv'}));a.download='developer-fixes.csv';a.click()}}
+</script>
