@@ -3,7 +3,7 @@ import os, re, json, time, html, datetime, urllib.request, urllib.error
 from html.parser import HTMLParser
 from urllib.parse import urljoin, urlparse
 
-KEY = os.environ.get("GEMINI_API_KEY", "")
+KEY = "".join(os.environ.get("GEMINI_API_KEY", "").split())  # drop stray spaces and line breaks
 MODEL = os.environ.get("MODEL") or "gemini-3.5-flash-lite"
 UA = {"User-Agent": "Mozilla/5.0 (compatible; SEOAgent/1.0)"}
 
@@ -125,7 +125,10 @@ def main():
     for site in sites:
         if not site.startswith("http"): site = "https://" + site
         try: report = audit(site)
-        except Exception as e: report = f"Run failed: {e}"
+        except Exception as e:
+            msg = str(e)
+            # never publish error details that could contain the key
+            report = "Run failed: " + (msg[:300] if msg.startswith("Gemini error") and KEY not in msg else type(e).__name__)
         if one:
             open("comment.md", "w").write(report[:60000])
             return
@@ -133,6 +136,9 @@ def main():
                 f"<body style='font-family:sans-serif;max-width:800px;margin:auto;padding:16px'><h1>{html.escape(host(site))}</h1>"
                 f"<p>{datetime.date.today()}</p><pre style='white-space:pre-wrap'>{html.escape(report)}</pre>")
         open(f"docs/{host(site)}.html", "w").write(page)
+    keep = {host(s if s.startswith("http") else "https://" + s) + ".html" for s in sites}
+    for f in os.listdir("docs"):
+        if f != "index.html" and f not in keep: os.remove("docs/" + f)  # sites removed from sites.txt
     links = "".join(f"<li><a href='{f}'>{f[:-5]}</a>" for f in sorted(os.listdir("docs")) if f != "index.html")
     open("docs/index.html", "w").write(f"<meta charset=utf-8><title>SEO Agent</title><h1>SEO Agent reports</h1><ul>{links}</ul>")
 
