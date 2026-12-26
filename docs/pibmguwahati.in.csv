@@ -1,7 +1,7 @@
-﻿priority,issue,url
-Medium,Duplicate title,https://pibmguwahati.in/
-Medium,Duplicate meta description,https://pibmguwahati.in/
-Medium,Duplicate title,https://www.pibmguwahati.in/
-Medium,Duplicate meta description,https://www.pibmguwahati.in/
-Low,2 images without alt text,https://pibmguwahati.in/
-Low,2 images without alt text,https://www.pibmguwahati.in/
+﻿priority,issue,url,developer_fix
+Medium,Duplicate title,https://pibmguwahati.in/,Write a unique <title> that describes only this page.
+Medium,Duplicate meta description,https://pibmguwahati.in/,Write a unique meta description for this page.
+Medium,Duplicate title,https://www.pibmguwahati.in/,Write a unique <title> that describes only this page.
+Medium,Duplicate meta description,https://www.pibmguwahati.in/,Write a unique meta description for this page.
+Low,2 images without alt text,https://pibmguwahati.in/,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,2 images without alt text,https://www.pibmguwahati.in/,"Add descriptive alt text to content images; use alt="""" for decorative ones."

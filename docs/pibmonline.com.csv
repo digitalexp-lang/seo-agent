@@ -1,2 +1,2 @@
-﻿priority,issue,url
-High,Page returns status 0,https://pibmonline.com/
+﻿priority,issue,url,developer_fix
+High,Page returns status 0,https://pibmonline.com/,"Restore the page or 301 redirect it to the closest live page, then update internal links to it."

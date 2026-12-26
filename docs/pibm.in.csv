@@ -1,148 +1,153 @@
-﻿priority,issue,url
-High,Page returns status 0,https://www.pibm.in/vision-mission.html
-High,Page returns status 0,https://www.pibm.in/13th-convocation-2023.html
-High,Page returns status 0,https://www.pibm.in/business-conclave-2022.html
-Medium,Duplicate title,https://pibm.in/
-Medium,Duplicate meta description,https://pibm.in/
-Medium,Duplicate title,https://www.pibm.in/
-Medium,Duplicate meta description,https://www.pibm.in/
-Medium,Meta description missing,https://www.pibm.in/15th-annual-convocation-ceremony.html
-Medium,Meta description missing,https://www.pibm.in/career-conclave-2025.html
-Medium,Thin content (under 300 words),https://www.pibm.in/career-conclave-2025.html
-Medium,Meta description missing,https://www.pibm.in/niti_manthan_updated.html
-Medium,0 H1 headings,https://www.pibm.in/niti_manthan_updated.html
-Medium,Canonical missing,https://www.pibm.in/niti_manthan_updated.html
-Medium,Thin content (under 300 words),https://www.pibm.in/niti_manthan_updated.html
-Medium,Thin content (under 300 words),https://www.pibm.in/pibm-bba-course.html
-Medium,Meta description missing,https://www.pibm.in/pibm-blog.html
-Medium,Thin content (under 300 words),https://www.pibm.in/profile-oriented-training.html
-Medium,Duplicate title,https://www.pibm.in/Index.aspx
-Medium,Duplicate meta description,https://www.pibm.in/Index.aspx
-Medium,Thin content (under 300 words),https://www.pibm.in/corporate-interface.html
-Medium,Thin content (under 300 words),https://www.pibm.in/international-conference-2021.html
-Medium,Meta description missing,https://www.pibm.in/NAAC-Governing-Body.html
-Medium,Thin content (under 300 words),https://www.pibm.in/NAAC-Governing-Body.html
-Medium,Thin content (under 300 words),https://www.pibm.in/core-values.html
-Medium,Thin content (under 300 words),https://www.pibm.in/fee-structure.html
-Medium,Thin content (under 300 words),https://www.pibm.in/mba-and-pgdm-admissions.html
-Medium,Thin content (under 300 words),https://www.pibm.in/ranking-recognitions.html
-Medium,Thin content (under 300 words),https://www.pibm.in/alumni-meet-2019.html
-Medium,Thin content (under 300 words),https://www.pibm.in/ceo-charisma-2022.html
-Medium,Thin content (under 300 words),https://www.pibm.in/ceo-charisma-series-2.html
-Medium,Thin content (under 300 words),https://www.pibm.in/ceo-charisma-series.html
-Medium,Thin content (under 300 words),https://www.pibm.in/ceos.html
-Medium,Thin content (under 300 words),https://www.pibm.in/cgthon-season-2-2021.html
-Medium,Thin content (under 300 words),https://www.pibm.in/convocation-2019.html
-Medium,Thin content (under 300 words),https://www.pibm.in/digilytics-2022.html
-Medium,Thin content (under 300 words),https://www.pibm.in/e-novus-2019.html
-Medium,Thin content (under 300 words),https://www.pibm.in/estate-ground-2020.html
-Medium,Thin content (under 300 words),https://www.pibm.in/fmcg-day-2018.html
-Medium,Thin content (under 300 words),https://www.pibm.in/fmcg-day.html
-Medium,Thin content (under 300 words),https://www.pibm.in/global-business-trends.html
-Medium,Thin content (under 300 words),https://www.pibm.in/innovating-retail.html
-Low,78 images without alt text,https://pibm.in/
-Low,78 images without alt text,https://www.pibm.in/
-Low,No JSON-LD schema,https://www.pibm.in/15th-annual-convocation-ceremony.html
-Low,1 images without alt text,https://www.pibm.in/about-pibm.html
-Low,No JSON-LD schema,https://www.pibm.in/about-pibm.html
-Low,No JSON-LD schema,https://www.pibm.in/career-conclave-2025.html
-Low,1 images without alt text,https://www.pibm.in/corporate-events.html
-Low,1 images without alt text,https://www.pibm.in/corporate-feedback.html
-Low,No JSON-LD schema,https://www.pibm.in/corporate-feedback.html
-Low,1 images without alt text,https://www.pibm.in/gearing-placements.html
-Low,No JSON-LD schema,https://www.pibm.in/gearing-placements.html
-Low,1 images without alt text,https://www.pibm.in/news-events.html
-Low,No JSON-LD schema,https://www.pibm.in/news-events.html
-Low,1 images without alt text,https://www.pibm.in/niti_manthan_updated.html
-Low,No JSON-LD schema,https://www.pibm.in/niti_manthan_updated.html
-Low,Title over 60 characters,https://www.pibm.in/pibm-bba-course.html
-Low,1 images without alt text,https://www.pibm.in/pibm-bba-course.html
-Low,1 images without alt text,https://www.pibm.in/pibm-blog.html
-Low,No JSON-LD schema,https://www.pibm.in/pibm-blog.html
-Low,1 images without alt text,https://www.pibm.in/profile-oriented-training.html
-Low,No JSON-LD schema,https://www.pibm.in/profile-oriented-training.html
-Low,81 images without alt text,https://www.pibm.in/student-testimonials.html
-Low,No JSON-LD schema,https://www.pibm.in/student-testimonials.html
-Low,1 images without alt text,https://www.pibm.in/training-for-mba-pgdm-courses.html
-Low,No JSON-LD schema,https://www.pibm.in/training-for-mba-pgdm-courses.html
-Low,78 images without alt text,https://www.pibm.in/Index.aspx
-Low,1 images without alt text,https://www.pibm.in/corporate-interface.html
-Low,1 images without alt text,https://www.pibm.in/international-conference-2019.html
-Low,No JSON-LD schema,https://www.pibm.in/international-conference-2019.html
-Low,1 images without alt text,https://www.pibm.in/international-conference-2021.html
-Low,No JSON-LD schema,https://www.pibm.in/international-conference-2021.html
-Low,1 images without alt text,https://www.pibm.in/international-conference.html
-Low,No JSON-LD schema,https://www.pibm.in/international-conference.html
-Low,1 images without alt text,https://www.pibm.in/NAAC-Governing-Body.html
-Low,No JSON-LD schema,https://www.pibm.in/NAAC-Governing-Body.html
-Low,1 images without alt text,https://www.pibm.in/advisory-board.html
-Low,No JSON-LD schema,https://www.pibm.in/advisory-board.html
-Low,1 images without alt text,https://www.pibm.in/core-values.html
-Low,No JSON-LD schema,https://www.pibm.in/core-values.html
-Low,Title over 60 characters,https://www.pibm.in/courses.html
-Low,1 images without alt text,https://www.pibm.in/courses.html
-Low,1 images without alt text,https://www.pibm.in/fee-structure.html
-Low,1 images without alt text,https://www.pibm.in/international-collaboration.html
-Low,No JSON-LD schema,https://www.pibm.in/international-collaboration.html
-Low,1 images without alt text,https://www.pibm.in/management.html
-Low,No JSON-LD schema,https://www.pibm.in/management.html
-Low,1 images without alt text,https://www.pibm.in/mba-and-pgdm-admissions.html
-Low,No JSON-LD schema,https://www.pibm.in/mba-and-pgdm-admissions.html
-Low,1 images without alt text,https://www.pibm.in/ranking-recognitions.html
-Low,No JSON-LD schema,https://www.pibm.in/ranking-recognitions.html
-Low,1 images without alt text,https://www.pibm.in/trainers.html
-Low,No JSON-LD schema,https://www.pibm.in/trainers.html
-Low,1 images without alt text,https://www.pibm.in/11th-convocation-2022.html
-Low,No JSON-LD schema,https://www.pibm.in/11th-convocation-2022.html
-Low,1 images without alt text,https://www.pibm.in/12th-convocation-2022.html
-Low,No JSON-LD schema,https://www.pibm.in/12th-convocation-2022.html
-Low,1 images without alt text,https://www.pibm.in/14th-convocation-2024.html
-Low,No JSON-LD schema,https://www.pibm.in/14th-convocation-2024.html
-Low,1 images without alt text,https://www.pibm.in/alumni-meet-2019.html
-Low,No JSON-LD schema,https://www.pibm.in/alumni-meet-2019.html
-Low,1 images without alt text,https://www.pibm.in/ballad-of-cxos-2020.html
-Low,No JSON-LD schema,https://www.pibm.in/ballad-of-cxos-2020.html
-Low,1 images without alt text,https://www.pibm.in/ceo-charisma-2022.html
-Low,No JSON-LD schema,https://www.pibm.in/ceo-charisma-2022.html
-Low,Title over 60 characters,https://www.pibm.in/ceo-charisma-series-1.html
-Low,1 images without alt text,https://www.pibm.in/ceo-charisma-series-1.html
-Low,No JSON-LD schema,https://www.pibm.in/ceo-charisma-series-1.html
-Low,Title over 60 characters,https://www.pibm.in/ceo-charisma-series-2.html
-Low,1 images without alt text,https://www.pibm.in/ceo-charisma-series-2.html
-Low,No JSON-LD schema,https://www.pibm.in/ceo-charisma-series-2.html
-Low,1 images without alt text,https://www.pibm.in/ceo-charisma-series.html
-Low,No JSON-LD schema,https://www.pibm.in/ceo-charisma-series.html
-Low,1 images without alt text,https://www.pibm.in/ceos.html
-Low,No JSON-LD schema,https://www.pibm.in/ceos.html
-Low,1 images without alt text,https://www.pibm.in/cgthon-2020.html
-Low,No JSON-LD schema,https://www.pibm.in/cgthon-2020.html
-Low,1 images without alt text,https://www.pibm.in/cgthon-season-2-2021.html
-Low,No JSON-LD schema,https://www.pibm.in/cgthon-season-2-2021.html
-Low,1 images without alt text,https://www.pibm.in/convocation-2019.html
-Low,No JSON-LD schema,https://www.pibm.in/convocation-2019.html
-Low,1 images without alt text,https://www.pibm.in/corporate-guests.html
-Low,1 images without alt text,https://www.pibm.in/corporate-panel.html
-Low,1 images without alt text,https://www.pibm.in/digilytics-2022.html
-Low,No JSON-LD schema,https://www.pibm.in/digilytics-2022.html
-Low,1 images without alt text,https://www.pibm.in/digimarcon-2020.html
-Low,No JSON-LD schema,https://www.pibm.in/digimarcon-2020.html
-Low,1 images without alt text,https://www.pibm.in/e-novus-2019.html
-Low,No JSON-LD schema,https://www.pibm.in/e-novus-2019.html
-Low,1 images without alt text,https://www.pibm.in/estate-ground-2020.html
-Low,No JSON-LD schema,https://www.pibm.in/estate-ground-2020.html
-Low,1 images without alt text,https://www.pibm.in/fintech-colloquium.html
-Low,No JSON-LD schema,https://www.pibm.in/fintech-colloquium.html
-Low,1 images without alt text,https://www.pibm.in/fmcg-day-2018.html
-Low,No JSON-LD schema,https://www.pibm.in/fmcg-day-2018.html
-Low,1 images without alt text,https://www.pibm.in/fmcg-day.html
-Low,No JSON-LD schema,https://www.pibm.in/fmcg-day.html
-Low,1 images without alt text,https://www.pibm.in/global-business-trends.html
-Low,No JSON-LD schema,https://www.pibm.in/global-business-trends.html
-Low,1 images without alt text,https://www.pibm.in/innovating-retail.html
-Low,No JSON-LD schema,https://www.pibm.in/innovating-retail.html
-Low,1 images without alt text,https://www.pibm.in/insure-quest.html
-Low,No JSON-LD schema,https://www.pibm.in/insure-quest.html
-Low,1 images without alt text,https://www.pibm.in/international-conference-2020.html
-Low,No JSON-LD schema,https://www.pibm.in/international-conference-2020.html
-Low,1 images without alt text,https://www.pibm.in/international-conference-2022.html
-Low,No JSON-LD schema,https://www.pibm.in/international-conference-2022.html
+﻿priority,issue,url,developer_fix
+Medium,Duplicate title,https://pibm.in/,Write a unique <title> that describes only this page.
+Medium,Duplicate meta description,https://pibm.in/,Write a unique meta description for this page.
+Medium,Duplicate title,https://www.pibm.in/,Write a unique <title> that describes only this page.
+Medium,Duplicate meta description,https://www.pibm.in/,Write a unique meta description for this page.
+Medium,Meta description missing,https://www.pibm.in/15th-annual-convocation-ceremony.html,"Add <meta name=""description"" content=""...""> up to 155 characters with a clear call to action."
+Medium,Meta description missing,https://www.pibm.in/career-conclave-2025.html,"Add <meta name=""description"" content=""...""> up to 155 characters with a clear call to action."
+Medium,Thin content (under 300 words),https://www.pibm.in/career-conclave-2025.html,"Review the page. Add useful content, or merge and 301 redirect it if it has no search purpose."
+Medium,Meta description missing,https://www.pibm.in/niti_manthan_updated.html,"Add <meta name=""description"" content=""...""> up to 155 characters with a clear call to action."
+Medium,0 H1 headings,https://www.pibm.in/niti_manthan_updated.html,Keep exactly one <h1> stating the page topic; change any others to <h2>.
+Medium,Canonical missing,https://www.pibm.in/niti_manthan_updated.html,"Add <link rel=""canonical"" href=""THIS PAGE URL""> in <head>, using the exact URL listed."
+Medium,Thin content (under 300 words),https://www.pibm.in/niti_manthan_updated.html,"Review the page. Add useful content, or merge and 301 redirect it if it has no search purpose."
+Medium,Thin content (under 300 words),https://www.pibm.in/pibm-bba-course.html,"Review the page. Add useful content, or merge and 301 redirect it if it has no search purpose."
+Medium,Meta description missing,https://www.pibm.in/pibm-blog.html,"Add <meta name=""description"" content=""...""> up to 155 characters with a clear call to action."
+Medium,Thin content (under 300 words),https://www.pibm.in/profile-oriented-training.html,"Review the page. Add useful content, or merge and 301 redirect it if it has no search purpose."
+Medium,Duplicate title,https://www.pibm.in/Index.aspx,Write a unique <title> that describes only this page.
+Medium,Duplicate meta description,https://www.pibm.in/Index.aspx,Write a unique meta description for this page.
+Medium,Thin content (under 300 words),https://www.pibm.in/corporate-interface.html,"Review the page. Add useful content, or merge and 301 redirect it if it has no search purpose."
+Medium,Thin content (under 300 words),https://www.pibm.in/international-conference-2021.html,"Review the page. Add useful content, or merge and 301 redirect it if it has no search purpose."
+Medium,Meta description missing,https://www.pibm.in/NAAC-Governing-Body.html,"Add <meta name=""description"" content=""...""> up to 155 characters with a clear call to action."
+Medium,Thin content (under 300 words),https://www.pibm.in/NAAC-Governing-Body.html,"Review the page. Add useful content, or merge and 301 redirect it if it has no search purpose."
+Medium,Thin content (under 300 words),https://www.pibm.in/core-values.html,"Review the page. Add useful content, or merge and 301 redirect it if it has no search purpose."
+Medium,Thin content (under 300 words),https://www.pibm.in/fee-structure.html,"Review the page. Add useful content, or merge and 301 redirect it if it has no search purpose."
+Medium,Thin content (under 300 words),https://www.pibm.in/mba-and-pgdm-admissions.html,"Review the page. Add useful content, or merge and 301 redirect it if it has no search purpose."
+Medium,Thin content (under 300 words),https://www.pibm.in/ranking-recognitions.html,"Review the page. Add useful content, or merge and 301 redirect it if it has no search purpose."
+Medium,Thin content (under 300 words),https://www.pibm.in/vision-mission.html,"Review the page. Add useful content, or merge and 301 redirect it if it has no search purpose."
+Medium,Thin content (under 300 words),https://www.pibm.in/alumni-meet-2019.html,"Review the page. Add useful content, or merge and 301 redirect it if it has no search purpose."
+Medium,Thin content (under 300 words),https://www.pibm.in/business-conclave-2022.html,"Review the page. Add useful content, or merge and 301 redirect it if it has no search purpose."
+Medium,Thin content (under 300 words),https://www.pibm.in/ceo-charisma-2022.html,"Review the page. Add useful content, or merge and 301 redirect it if it has no search purpose."
+Medium,Thin content (under 300 words),https://www.pibm.in/ceo-charisma-series-2.html,"Review the page. Add useful content, or merge and 301 redirect it if it has no search purpose."
+Medium,Thin content (under 300 words),https://www.pibm.in/ceo-charisma-series.html,"Review the page. Add useful content, or merge and 301 redirect it if it has no search purpose."
+Medium,Thin content (under 300 words),https://www.pibm.in/ceos.html,"Review the page. Add useful content, or merge and 301 redirect it if it has no search purpose."
+Medium,Thin content (under 300 words),https://www.pibm.in/cgthon-season-2-2021.html,"Review the page. Add useful content, or merge and 301 redirect it if it has no search purpose."
+Medium,Thin content (under 300 words),https://www.pibm.in/convocation-2019.html,"Review the page. Add useful content, or merge and 301 redirect it if it has no search purpose."
+Medium,Thin content (under 300 words),https://www.pibm.in/digilytics-2022.html,"Review the page. Add useful content, or merge and 301 redirect it if it has no search purpose."
+Medium,Thin content (under 300 words),https://www.pibm.in/e-novus-2019.html,"Review the page. Add useful content, or merge and 301 redirect it if it has no search purpose."
+Medium,Thin content (under 300 words),https://www.pibm.in/estate-ground-2020.html,"Review the page. Add useful content, or merge and 301 redirect it if it has no search purpose."
+Medium,Thin content (under 300 words),https://www.pibm.in/fmcg-day-2018.html,"Review the page. Add useful content, or merge and 301 redirect it if it has no search purpose."
+Medium,Thin content (under 300 words),https://www.pibm.in/fmcg-day.html,"Review the page. Add useful content, or merge and 301 redirect it if it has no search purpose."
+Medium,Thin content (under 300 words),https://www.pibm.in/global-business-trends.html,"Review the page. Add useful content, or merge and 301 redirect it if it has no search purpose."
+Medium,Thin content (under 300 words),https://www.pibm.in/innovating-retail.html,"Review the page. Add useful content, or merge and 301 redirect it if it has no search purpose."
+Low,78 images without alt text,https://pibm.in/,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,78 images without alt text,https://www.pibm.in/,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,No JSON-LD schema,https://www.pibm.in/15th-annual-convocation-ceremony.html,Add JSON-LD schema that matches the visible content of the page type.
+Low,1 images without alt text,https://www.pibm.in/about-pibm.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,No JSON-LD schema,https://www.pibm.in/about-pibm.html,Add JSON-LD schema that matches the visible content of the page type.
+Low,No JSON-LD schema,https://www.pibm.in/career-conclave-2025.html,Add JSON-LD schema that matches the visible content of the page type.
+Low,1 images without alt text,https://www.pibm.in/corporate-events.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,1 images without alt text,https://www.pibm.in/corporate-feedback.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,No JSON-LD schema,https://www.pibm.in/corporate-feedback.html,Add JSON-LD schema that matches the visible content of the page type.
+Low,1 images without alt text,https://www.pibm.in/gearing-placements.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,No JSON-LD schema,https://www.pibm.in/gearing-placements.html,Add JSON-LD schema that matches the visible content of the page type.
+Low,1 images without alt text,https://www.pibm.in/news-events.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,No JSON-LD schema,https://www.pibm.in/news-events.html,Add JSON-LD schema that matches the visible content of the page type.
+Low,1 images without alt text,https://www.pibm.in/niti_manthan_updated.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,No JSON-LD schema,https://www.pibm.in/niti_manthan_updated.html,Add JSON-LD schema that matches the visible content of the page type.
+Low,Title over 60 characters,https://www.pibm.in/pibm-bba-course.html,"Shorten the <title> to 60 characters or fewer, keeping the main keyword first."
+Low,1 images without alt text,https://www.pibm.in/pibm-bba-course.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,1 images without alt text,https://www.pibm.in/pibm-blog.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,No JSON-LD schema,https://www.pibm.in/pibm-blog.html,Add JSON-LD schema that matches the visible content of the page type.
+Low,1 images without alt text,https://www.pibm.in/profile-oriented-training.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,No JSON-LD schema,https://www.pibm.in/profile-oriented-training.html,Add JSON-LD schema that matches the visible content of the page type.
+Low,81 images without alt text,https://www.pibm.in/student-testimonials.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,No JSON-LD schema,https://www.pibm.in/student-testimonials.html,Add JSON-LD schema that matches the visible content of the page type.
+Low,1 images without alt text,https://www.pibm.in/training-for-mba-pgdm-courses.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,No JSON-LD schema,https://www.pibm.in/training-for-mba-pgdm-courses.html,Add JSON-LD schema that matches the visible content of the page type.
+Low,78 images without alt text,https://www.pibm.in/Index.aspx,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,1 images without alt text,https://www.pibm.in/corporate-interface.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,1 images without alt text,https://www.pibm.in/international-conference-2019.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,No JSON-LD schema,https://www.pibm.in/international-conference-2019.html,Add JSON-LD schema that matches the visible content of the page type.
+Low,1 images without alt text,https://www.pibm.in/international-conference-2021.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,No JSON-LD schema,https://www.pibm.in/international-conference-2021.html,Add JSON-LD schema that matches the visible content of the page type.
+Low,1 images without alt text,https://www.pibm.in/international-conference.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,No JSON-LD schema,https://www.pibm.in/international-conference.html,Add JSON-LD schema that matches the visible content of the page type.
+Low,1 images without alt text,https://www.pibm.in/NAAC-Governing-Body.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,No JSON-LD schema,https://www.pibm.in/NAAC-Governing-Body.html,Add JSON-LD schema that matches the visible content of the page type.
+Low,1 images without alt text,https://www.pibm.in/advisory-board.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,No JSON-LD schema,https://www.pibm.in/advisory-board.html,Add JSON-LD schema that matches the visible content of the page type.
+Low,1 images without alt text,https://www.pibm.in/core-values.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,No JSON-LD schema,https://www.pibm.in/core-values.html,Add JSON-LD schema that matches the visible content of the page type.
+Low,Title over 60 characters,https://www.pibm.in/courses.html,"Shorten the <title> to 60 characters or fewer, keeping the main keyword first."
+Low,1 images without alt text,https://www.pibm.in/courses.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,1 images without alt text,https://www.pibm.in/fee-structure.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,1 images without alt text,https://www.pibm.in/international-collaboration.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,No JSON-LD schema,https://www.pibm.in/international-collaboration.html,Add JSON-LD schema that matches the visible content of the page type.
+Low,1 images without alt text,https://www.pibm.in/management.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,No JSON-LD schema,https://www.pibm.in/management.html,Add JSON-LD schema that matches the visible content of the page type.
+Low,1 images without alt text,https://www.pibm.in/mba-and-pgdm-admissions.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,No JSON-LD schema,https://www.pibm.in/mba-and-pgdm-admissions.html,Add JSON-LD schema that matches the visible content of the page type.
+Low,1 images without alt text,https://www.pibm.in/ranking-recognitions.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,No JSON-LD schema,https://www.pibm.in/ranking-recognitions.html,Add JSON-LD schema that matches the visible content of the page type.
+Low,1 images without alt text,https://www.pibm.in/trainers.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,No JSON-LD schema,https://www.pibm.in/trainers.html,Add JSON-LD schema that matches the visible content of the page type.
+Low,1 images without alt text,https://www.pibm.in/vision-mission.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,No JSON-LD schema,https://www.pibm.in/vision-mission.html,Add JSON-LD schema that matches the visible content of the page type.
+Low,1 images without alt text,https://www.pibm.in/11th-convocation-2022.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,No JSON-LD schema,https://www.pibm.in/11th-convocation-2022.html,Add JSON-LD schema that matches the visible content of the page type.
+Low,1 images without alt text,https://www.pibm.in/12th-convocation-2022.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,No JSON-LD schema,https://www.pibm.in/12th-convocation-2022.html,Add JSON-LD schema that matches the visible content of the page type.
+Low,1 images without alt text,https://www.pibm.in/13th-convocation-2023.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,No JSON-LD schema,https://www.pibm.in/13th-convocation-2023.html,Add JSON-LD schema that matches the visible content of the page type.
+Low,1 images without alt text,https://www.pibm.in/14th-convocation-2024.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,No JSON-LD schema,https://www.pibm.in/14th-convocation-2024.html,Add JSON-LD schema that matches the visible content of the page type.
+Low,1 images without alt text,https://www.pibm.in/alumni-meet-2019.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,No JSON-LD schema,https://www.pibm.in/alumni-meet-2019.html,Add JSON-LD schema that matches the visible content of the page type.
+Low,1 images without alt text,https://www.pibm.in/ballad-of-cxos-2020.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,No JSON-LD schema,https://www.pibm.in/ballad-of-cxos-2020.html,Add JSON-LD schema that matches the visible content of the page type.
+Low,1 images without alt text,https://www.pibm.in/business-conclave-2022.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,No JSON-LD schema,https://www.pibm.in/business-conclave-2022.html,Add JSON-LD schema that matches the visible content of the page type.
+Low,1 images without alt text,https://www.pibm.in/ceo-charisma-2022.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,No JSON-LD schema,https://www.pibm.in/ceo-charisma-2022.html,Add JSON-LD schema that matches the visible content of the page type.
+Low,Title over 60 characters,https://www.pibm.in/ceo-charisma-series-1.html,"Shorten the <title> to 60 characters or fewer, keeping the main keyword first."
+Low,1 images without alt text,https://www.pibm.in/ceo-charisma-series-1.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,No JSON-LD schema,https://www.pibm.in/ceo-charisma-series-1.html,Add JSON-LD schema that matches the visible content of the page type.
+Low,Title over 60 characters,https://www.pibm.in/ceo-charisma-series-2.html,"Shorten the <title> to 60 characters or fewer, keeping the main keyword first."
+Low,1 images without alt text,https://www.pibm.in/ceo-charisma-series-2.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,No JSON-LD schema,https://www.pibm.in/ceo-charisma-series-2.html,Add JSON-LD schema that matches the visible content of the page type.
+Low,1 images without alt text,https://www.pibm.in/ceo-charisma-series.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,No JSON-LD schema,https://www.pibm.in/ceo-charisma-series.html,Add JSON-LD schema that matches the visible content of the page type.
+Low,1 images without alt text,https://www.pibm.in/ceos.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,No JSON-LD schema,https://www.pibm.in/ceos.html,Add JSON-LD schema that matches the visible content of the page type.
+Low,1 images without alt text,https://www.pibm.in/cgthon-2020.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,No JSON-LD schema,https://www.pibm.in/cgthon-2020.html,Add JSON-LD schema that matches the visible content of the page type.
+Low,1 images without alt text,https://www.pibm.in/cgthon-season-2-2021.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,No JSON-LD schema,https://www.pibm.in/cgthon-season-2-2021.html,Add JSON-LD schema that matches the visible content of the page type.
+Low,1 images without alt text,https://www.pibm.in/convocation-2019.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,No JSON-LD schema,https://www.pibm.in/convocation-2019.html,Add JSON-LD schema that matches the visible content of the page type.
+Low,1 images without alt text,https://www.pibm.in/corporate-guests.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,1 images without alt text,https://www.pibm.in/corporate-panel.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,1 images without alt text,https://www.pibm.in/digilytics-2022.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,No JSON-LD schema,https://www.pibm.in/digilytics-2022.html,Add JSON-LD schema that matches the visible content of the page type.
+Low,1 images without alt text,https://www.pibm.in/digimarcon-2020.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,No JSON-LD schema,https://www.pibm.in/digimarcon-2020.html,Add JSON-LD schema that matches the visible content of the page type.
+Low,1 images without alt text,https://www.pibm.in/e-novus-2019.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,No JSON-LD schema,https://www.pibm.in/e-novus-2019.html,Add JSON-LD schema that matches the visible content of the page type.
+Low,1 images without alt text,https://www.pibm.in/estate-ground-2020.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,No JSON-LD schema,https://www.pibm.in/estate-ground-2020.html,Add JSON-LD schema that matches the visible content of the page type.
+Low,1 images without alt text,https://www.pibm.in/fintech-colloquium.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,No JSON-LD schema,https://www.pibm.in/fintech-colloquium.html,Add JSON-LD schema that matches the visible content of the page type.
+Low,1 images without alt text,https://www.pibm.in/fmcg-day-2018.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,No JSON-LD schema,https://www.pibm.in/fmcg-day-2018.html,Add JSON-LD schema that matches the visible content of the page type.
+Low,1 images without alt text,https://www.pibm.in/fmcg-day.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,No JSON-LD schema,https://www.pibm.in/fmcg-day.html,Add JSON-LD schema that matches the visible content of the page type.
+Low,1 images without alt text,https://www.pibm.in/global-business-trends.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,No JSON-LD schema,https://www.pibm.in/global-business-trends.html,Add JSON-LD schema that matches the visible content of the page type.
+Low,1 images without alt text,https://www.pibm.in/innovating-retail.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,No JSON-LD schema,https://www.pibm.in/innovating-retail.html,Add JSON-LD schema that matches the visible content of the page type.
+Low,1 images without alt text,https://www.pibm.in/insure-quest.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,No JSON-LD schema,https://www.pibm.in/insure-quest.html,Add JSON-LD schema that matches the visible content of the page type.
+Low,1 images without alt text,https://www.pibm.in/international-conference-2020.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,No JSON-LD schema,https://www.pibm.in/international-conference-2020.html,Add JSON-LD schema that matches the visible content of the page type.
+Low,1 images without alt text,https://www.pibm.in/international-conference-2022.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,No JSON-LD schema,https://www.pibm.in/international-conference-2022.html,Add JSON-LD schema that matches the visible content of the page type.

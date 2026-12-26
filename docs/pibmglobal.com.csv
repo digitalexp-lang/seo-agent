@@ -1,123 +1,133 @@
-﻿priority,issue,url
-High,Page returns status 0,https://pibmglobal.com/recruiter.html
-High,Page returns status 0,https://pibmglobal.com/california-state-university-san-bernardino.html
-High,Page returns status 0,https://pibmglobal.com/admission.html 
-High,Page returns status 500,https://pibmglobal.com/index.aspx
-Medium,Duplicate title,https://pibmglobal.com/
-Medium,Duplicate meta description,https://pibmglobal.com/
-Medium,2 H1 headings,https://pibmglobal.com/
-Medium,0 H1 headings,https://pibmglobal.com/about-us.html
-Medium,0 H1 headings,https://pibmglobal.com/vision-mission.html
-Medium,Thin content (under 300 words),https://pibmglobal.com/vision-mission.html
-Medium,0 H1 headings,https://pibmglobal.com/management.html
-Medium,Duplicate title,https://pibmglobal.com/values-beliefs.html
-Medium,Meta description missing,https://pibmglobal.com/values-beliefs.html
-Medium,0 H1 headings,https://pibmglobal.com/values-beliefs.html
-Medium,Thin content (under 300 words),https://pibmglobal.com/values-beliefs.html
-Medium,Duplicate title,https://pibmglobal.com/faculty.html
-Medium,Meta description missing,https://pibmglobal.com/faculty.html
-Medium,0 H1 headings,https://pibmglobal.com/faculty.html
-Medium,Thin content (under 300 words),https://pibmglobal.com/faculty.html
-Medium,0 H1 headings,https://pibmglobal.com/recognitions.html
-Medium,Thin content (under 300 words),https://pibmglobal.com/recognitions.html
-Medium,0 H1 headings,https://pibmglobal.com/affliations-collaborations.html
-Medium,Thin content (under 300 words),https://pibmglobal.com/affliations-collaborations.html
-Medium,Duplicate title,https://pibmglobal.com/international-mba-in-usa.html
-Medium,Meta description missing,https://pibmglobal.com/international-mba-in-usa.html
-Medium,0 H1 headings,https://pibmglobal.com/international-mba-in-usa.html
-Medium,0 H1 headings,https://pibmglobal.com/global-joint-degree-program.html
-Medium,0 H1 headings,https://pibmglobal.com/gjdp-with-lawrence-technological-university.html
-Medium,0 H1 headings,https://pibmglobal.com/gjdp-with-university-of-bridgeport.html
-Medium,Duplicate meta description,https://pibmglobal.com/gjdp-with-alliant-international-university.html
-Medium,0 H1 headings,https://pibmglobal.com/gjdp-with-alliant-international-university.html
-Medium,0 H1 headings,https://pibmglobal.com/global-skills.html
-Medium,Thin content (under 300 words),https://pibmglobal.com/global-skills.html
-Medium,0 H1 headings,https://pibmglobal.com/internships.html
-Medium,Meta description missing,https://pibmglobal.com/international-collaboration.html
-Medium,Duplicate meta description,https://pibmglobal.com/IELTS-Exam-Training.html
-Medium,0 H1 headings,https://pibmglobal.com/IELTS-Exam-Training.html
-Medium,0 H1 headings,https://pibmglobal.com/certifications-and-workshops.html
-Medium,0 H1 headings,https://pibmglobal.com/admission.html
-Medium,Duplicate title,https://pibmglobal.com/visa-assistance.html
-Medium,Meta description missing,https://pibmglobal.com/visa-assistance.html
-Medium,Duplicate title,https://pibmglobal.com/placements.html
-Medium,Meta description missing,https://pibmglobal.com/placements.html
-Medium,0 H1 headings,https://pibmglobal.com/placements.html
-Medium,Thin content (under 300 words),https://pibmglobal.com/placements.html
-Medium,Duplicate title,https://pibmglobal.com/contact.html
-Medium,Meta description missing,https://pibmglobal.com/contact.html
-Medium,0 H1 headings,https://pibmglobal.com/contact.html
-Medium,Thin content (under 300 words),https://pibmglobal.com/contact.html
-Medium,Duplicate title,https://pibmglobal.com/index.html
-Medium,Duplicate meta description,https://pibmglobal.com/index.html
-Medium,2 H1 headings,https://pibmglobal.com/index.html
-Medium,Meta description missing,https://pibmglobal.com/california-state-university-chico.html
-Medium,0 H1 headings,https://pibmglobal.com/california-state-university-chico.html
-Medium,Meta description missing,https://pibmglobal.com/cardiff-metropolitan-university-uk.html
-Medium,0 H1 headings,https://pibmglobal.com/cardiff-metropolitan-university-uk.html
-Medium,Meta description missing,https://pibmglobal.com/clark-university-uk.html
-Medium,0 H1 headings,https://pibmglobal.com/clark-university-uk.html
-Medium,Meta description missing,https://pibmglobal.com/international-school-of-management-germany.html
-Medium,0 H1 headings,https://pibmglobal.com/international-school-of-management-germany.html
-Medium,Meta description missing,https://pibmglobal.com/kedge-business-school-france.html
-Medium,0 H1 headings,https://pibmglobal.com/kedge-business-school-france.html
-Medium,Meta description missing,https://pibmglobal.com/lawrence-technological-university.html
-Medium,0 H1 headings,https://pibmglobal.com/lawrence-technological-university.html
-Medium,Meta description missing,https://pibmglobal.com/montpellier-business-school-france.html
-Medium,0 H1 headings,https://pibmglobal.com/montpellier-business-school-france.html
-Medium,Meta description missing,https://pibmglobal.com/rennes-school-of-business-france.html
-Medium,0 H1 headings,https://pibmglobal.com/rennes-school-of-business-france.html
-Medium,Meta description missing,https://pibmglobal.com/sbs-swiss-business-school-switzerland.html
-Medium,0 H1 headings,https://pibmglobal.com/sbs-swiss-business-school-switzerland.html
-Medium,Meta description missing,https://pibmglobal.com/ubi-business-school-belgium.html
-Medium,0 H1 headings,https://pibmglobal.com/ubi-business-school-belgium.html
-Medium,Duplicate title,http://pibmglobal.com/admission.html
-Medium,Duplicate meta description,http://pibmglobal.com/admission.html
-Medium,2 H1 headings,http://pibmglobal.com/admission.html
-Medium,Duplicate title,https://pibmglobal.com/recruiter.html 
-Medium,Meta description missing,https://pibmglobal.com/recruiter.html 
-Medium,0 H1 headings,https://pibmglobal.com/recruiter.html 
-Medium,Thin content (under 300 words),https://pibmglobal.com/recruiter.html 
-Low,Title over 60 characters,https://pibmglobal.com/
-Low,43 images without alt text,https://pibmglobal.com/
-Low,8 images without alt text,https://pibmglobal.com/about-us.html
-Low,2 images without alt text,https://pibmglobal.com/vision-mission.html
-Low,9 images without alt text,https://pibmglobal.com/management.html
-Low,4 images without alt text,https://pibmglobal.com/values-beliefs.html
-Low,No JSON-LD schema,https://pibmglobal.com/values-beliefs.html
-Low,15 images without alt text,https://pibmglobal.com/faculty.html
-Low,No JSON-LD schema,https://pibmglobal.com/faculty.html
-Low,11 images without alt text,https://pibmglobal.com/recognitions.html
-Low,Title over 60 characters,https://pibmglobal.com/affliations-collaborations.html
-Low,11 images without alt text,https://pibmglobal.com/affliations-collaborations.html
-Low,12 images without alt text,https://pibmglobal.com/international-mba-in-usa.html
-Low,No JSON-LD schema,https://pibmglobal.com/international-mba-in-usa.html
-Low,Title over 60 characters,https://pibmglobal.com/global-joint-degree-program.html
-Low,Title over 60 characters,https://pibmglobal.com/gjdp-with-lawrence-technological-university.html
-Low,58 images without alt text,https://pibmglobal.com/gjdp-with-lawrence-technological-university.html
-Low,Title over 60 characters,https://pibmglobal.com/gjdp-with-alliant-international-university.html
-Low,2 images without alt text,https://pibmglobal.com/global-skills.html
-Low,33 images without alt text,https://pibmglobal.com/internships.html
-Low,No JSON-LD schema,https://pibmglobal.com/international-collaboration.html
-Low,13 images without alt text,https://pibmglobal.com/IELTS-Exam-Training.html
-Low,21 images without alt text,https://pibmglobal.com/certifications-and-workshops.html
-Low,1 images without alt text,https://pibmglobal.com/admission.html
-Low,11 images without alt text,https://pibmglobal.com/visa-assistance.html
-Low,No JSON-LD schema,https://pibmglobal.com/visa-assistance.html
-Low,No JSON-LD schema,https://pibmglobal.com/placements.html
-Low,1 images without alt text,https://pibmglobal.com/contact.html
-Low,No JSON-LD schema,https://pibmglobal.com/contact.html
-Low,Title over 60 characters,https://pibmglobal.com/index.html
-Low,43 images without alt text,https://pibmglobal.com/index.html
-Low,4 images without alt text,https://pibmglobal.com/california-state-university-chico.html
-Low,4 images without alt text,https://pibmglobal.com/cardiff-metropolitan-university-uk.html
-Low,4 images without alt text,https://pibmglobal.com/clark-university-uk.html
-Low,1 images without alt text,https://pibmglobal.com/kedge-business-school-france.html
-Low,4 images without alt text,https://pibmglobal.com/lawrence-technological-university.html
-Low,1 images without alt text,https://pibmglobal.com/montpellier-business-school-france.html
-Low,1 images without alt text,https://pibmglobal.com/rennes-school-of-business-france.html
-Low,3 images without alt text,https://pibmglobal.com/ubi-business-school-belgium.html
-Low,Title over 60 characters,http://pibmglobal.com/admission.html
-Low,43 images without alt text,http://pibmglobal.com/admission.html
-Low,31 images without alt text,https://pibmglobal.com/recruiter.html 
-Low,No JSON-LD schema,https://pibmglobal.com/recruiter.html 
+﻿priority,issue,url,developer_fix
+High,Page returns status 0,https://pibmglobal.com/vision-mission.html,"Restore the page or 301 redirect it to the closest live page, then update internal links to it."
+High,Page returns status 500,https://pibmglobal.com/index.aspx,"Restore the page or 301 redirect it to the closest live page, then update internal links to it."
+Medium,Duplicate title,https://pibmglobal.com/,Write a unique <title> that describes only this page.
+Medium,Duplicate meta description,https://pibmglobal.com/,Write a unique meta description for this page.
+Medium,2 H1 headings,https://pibmglobal.com/,Keep exactly one <h1> stating the page topic; change any others to <h2>.
+Medium,0 H1 headings,https://pibmglobal.com/about-us.html,Keep exactly one <h1> stating the page topic; change any others to <h2>.
+Medium,0 H1 headings,https://pibmglobal.com/management.html,Keep exactly one <h1> stating the page topic; change any others to <h2>.
+Medium,Duplicate title,https://pibmglobal.com/values-beliefs.html,Write a unique <title> that describes only this page.
+Medium,Meta description missing,https://pibmglobal.com/values-beliefs.html,"Add <meta name=""description"" content=""...""> up to 155 characters with a clear call to action."
+Medium,0 H1 headings,https://pibmglobal.com/values-beliefs.html,Keep exactly one <h1> stating the page topic; change any others to <h2>.
+Medium,Thin content (under 300 words),https://pibmglobal.com/values-beliefs.html,"Review the page. Add useful content, or merge and 301 redirect it if it has no search purpose."
+Medium,Duplicate title,https://pibmglobal.com/faculty.html,Write a unique <title> that describes only this page.
+Medium,Meta description missing,https://pibmglobal.com/faculty.html,"Add <meta name=""description"" content=""...""> up to 155 characters with a clear call to action."
+Medium,0 H1 headings,https://pibmglobal.com/faculty.html,Keep exactly one <h1> stating the page topic; change any others to <h2>.
+Medium,Thin content (under 300 words),https://pibmglobal.com/faculty.html,"Review the page. Add useful content, or merge and 301 redirect it if it has no search purpose."
+Medium,0 H1 headings,https://pibmglobal.com/recognitions.html,Keep exactly one <h1> stating the page topic; change any others to <h2>.
+Medium,Thin content (under 300 words),https://pibmglobal.com/recognitions.html,"Review the page. Add useful content, or merge and 301 redirect it if it has no search purpose."
+Medium,0 H1 headings,https://pibmglobal.com/affliations-collaborations.html,Keep exactly one <h1> stating the page topic; change any others to <h2>.
+Medium,Thin content (under 300 words),https://pibmglobal.com/affliations-collaborations.html,"Review the page. Add useful content, or merge and 301 redirect it if it has no search purpose."
+Medium,Duplicate title,https://pibmglobal.com/international-mba-in-usa.html,Write a unique <title> that describes only this page.
+Medium,Meta description missing,https://pibmglobal.com/international-mba-in-usa.html,"Add <meta name=""description"" content=""...""> up to 155 characters with a clear call to action."
+Medium,0 H1 headings,https://pibmglobal.com/international-mba-in-usa.html,Keep exactly one <h1> stating the page topic; change any others to <h2>.
+Medium,0 H1 headings,https://pibmglobal.com/global-joint-degree-program.html,Keep exactly one <h1> stating the page topic; change any others to <h2>.
+Medium,0 H1 headings,https://pibmglobal.com/gjdp-with-lawrence-technological-university.html,Keep exactly one <h1> stating the page topic; change any others to <h2>.
+Medium,0 H1 headings,https://pibmglobal.com/gjdp-with-university-of-bridgeport.html,Keep exactly one <h1> stating the page topic; change any others to <h2>.
+Medium,Duplicate meta description,https://pibmglobal.com/gjdp-with-alliant-international-university.html,Write a unique meta description for this page.
+Medium,0 H1 headings,https://pibmglobal.com/gjdp-with-alliant-international-university.html,Keep exactly one <h1> stating the page topic; change any others to <h2>.
+Medium,0 H1 headings,https://pibmglobal.com/global-skills.html,Keep exactly one <h1> stating the page topic; change any others to <h2>.
+Medium,Thin content (under 300 words),https://pibmglobal.com/global-skills.html,"Review the page. Add useful content, or merge and 301 redirect it if it has no search purpose."
+Medium,0 H1 headings,https://pibmglobal.com/internships.html,Keep exactly one <h1> stating the page topic; change any others to <h2>.
+Medium,Meta description missing,https://pibmglobal.com/international-collaboration.html,"Add <meta name=""description"" content=""...""> up to 155 characters with a clear call to action."
+Medium,Duplicate meta description,https://pibmglobal.com/IELTS-Exam-Training.html,Write a unique meta description for this page.
+Medium,0 H1 headings,https://pibmglobal.com/IELTS-Exam-Training.html,Keep exactly one <h1> stating the page topic; change any others to <h2>.
+Medium,0 H1 headings,https://pibmglobal.com/certifications-and-workshops.html,Keep exactly one <h1> stating the page topic; change any others to <h2>.
+Medium,Duplicate title,https://pibmglobal.com/admission.html,Write a unique <title> that describes only this page.
+Medium,Duplicate meta description,https://pibmglobal.com/admission.html,Write a unique meta description for this page.
+Medium,0 H1 headings,https://pibmglobal.com/admission.html,Keep exactly one <h1> stating the page topic; change any others to <h2>.
+Medium,Duplicate title,https://pibmglobal.com/visa-assistance.html,Write a unique <title> that describes only this page.
+Medium,Meta description missing,https://pibmglobal.com/visa-assistance.html,"Add <meta name=""description"" content=""...""> up to 155 characters with a clear call to action."
+Medium,Duplicate title,https://pibmglobal.com/placements.html,Write a unique <title> that describes only this page.
+Medium,Meta description missing,https://pibmglobal.com/placements.html,"Add <meta name=""description"" content=""...""> up to 155 characters with a clear call to action."
+Medium,0 H1 headings,https://pibmglobal.com/placements.html,Keep exactly one <h1> stating the page topic; change any others to <h2>.
+Medium,Thin content (under 300 words),https://pibmglobal.com/placements.html,"Review the page. Add useful content, or merge and 301 redirect it if it has no search purpose."
+Medium,Duplicate title,https://pibmglobal.com/recruiter.html,Write a unique <title> that describes only this page.
+Medium,Meta description missing,https://pibmglobal.com/recruiter.html,"Add <meta name=""description"" content=""...""> up to 155 characters with a clear call to action."
+Medium,0 H1 headings,https://pibmglobal.com/recruiter.html,Keep exactly one <h1> stating the page topic; change any others to <h2>.
+Medium,Thin content (under 300 words),https://pibmglobal.com/recruiter.html,"Review the page. Add useful content, or merge and 301 redirect it if it has no search purpose."
+Medium,Duplicate title,https://pibmglobal.com/contact.html,Write a unique <title> that describes only this page.
+Medium,Meta description missing,https://pibmglobal.com/contact.html,"Add <meta name=""description"" content=""...""> up to 155 characters with a clear call to action."
+Medium,0 H1 headings,https://pibmglobal.com/contact.html,Keep exactly one <h1> stating the page topic; change any others to <h2>.
+Medium,Thin content (under 300 words),https://pibmglobal.com/contact.html,"Review the page. Add useful content, or merge and 301 redirect it if it has no search purpose."
+Medium,Meta description missing,https://pibmglobal.com/california-state-university-chico.html,"Add <meta name=""description"" content=""...""> up to 155 characters with a clear call to action."
+Medium,0 H1 headings,https://pibmglobal.com/california-state-university-chico.html,Keep exactly one <h1> stating the page topic; change any others to <h2>.
+Medium,Meta description missing,https://pibmglobal.com/california-state-university-san-bernardino.html,"Add <meta name=""description"" content=""...""> up to 155 characters with a clear call to action."
+Medium,0 H1 headings,https://pibmglobal.com/california-state-university-san-bernardino.html,Keep exactly one <h1> stating the page topic; change any others to <h2>.
+Medium,Meta description missing,https://pibmglobal.com/cardiff-metropolitan-university-uk.html,"Add <meta name=""description"" content=""...""> up to 155 characters with a clear call to action."
+Medium,0 H1 headings,https://pibmglobal.com/cardiff-metropolitan-university-uk.html,Keep exactly one <h1> stating the page topic; change any others to <h2>.
+Medium,Meta description missing,https://pibmglobal.com/clark-university-uk.html,"Add <meta name=""description"" content=""...""> up to 155 characters with a clear call to action."
+Medium,0 H1 headings,https://pibmglobal.com/clark-university-uk.html,Keep exactly one <h1> stating the page topic; change any others to <h2>.
+Medium,Meta description missing,https://pibmglobal.com/international-school-of-management-germany.html,"Add <meta name=""description"" content=""...""> up to 155 characters with a clear call to action."
+Medium,0 H1 headings,https://pibmglobal.com/international-school-of-management-germany.html,Keep exactly one <h1> stating the page topic; change any others to <h2>.
+Medium,Meta description missing,https://pibmglobal.com/kedge-business-school-france.html,"Add <meta name=""description"" content=""...""> up to 155 characters with a clear call to action."
+Medium,0 H1 headings,https://pibmglobal.com/kedge-business-school-france.html,Keep exactly one <h1> stating the page topic; change any others to <h2>.
+Medium,Meta description missing,https://pibmglobal.com/lawrence-technological-university.html,"Add <meta name=""description"" content=""...""> up to 155 characters with a clear call to action."
+Medium,0 H1 headings,https://pibmglobal.com/lawrence-technological-university.html,Keep exactly one <h1> stating the page topic; change any others to <h2>.
+Medium,Meta description missing,https://pibmglobal.com/montpellier-business-school-france.html,"Add <meta name=""description"" content=""...""> up to 155 characters with a clear call to action."
+Medium,0 H1 headings,https://pibmglobal.com/montpellier-business-school-france.html,Keep exactly one <h1> stating the page topic; change any others to <h2>.
+Medium,Meta description missing,https://pibmglobal.com/rennes-school-of-business-france.html,"Add <meta name=""description"" content=""...""> up to 155 characters with a clear call to action."
+Medium,0 H1 headings,https://pibmglobal.com/rennes-school-of-business-france.html,Keep exactly one <h1> stating the page topic; change any others to <h2>.
+Medium,Meta description missing,https://pibmglobal.com/sbs-swiss-business-school-switzerland.html,"Add <meta name=""description"" content=""...""> up to 155 characters with a clear call to action."
+Medium,0 H1 headings,https://pibmglobal.com/sbs-swiss-business-school-switzerland.html,Keep exactly one <h1> stating the page topic; change any others to <h2>.
+Medium,Meta description missing,https://pibmglobal.com/ubi-business-school-belgium.html,"Add <meta name=""description"" content=""...""> up to 155 characters with a clear call to action."
+Medium,0 H1 headings,https://pibmglobal.com/ubi-business-school-belgium.html,Keep exactly one <h1> stating the page topic; change any others to <h2>.
+Medium,Duplicate title,https://pibmglobal.com/admission.html ,Write a unique <title> that describes only this page.
+Medium,Duplicate meta description,https://pibmglobal.com/admission.html ,Write a unique meta description for this page.
+Medium,0 H1 headings,https://pibmglobal.com/admission.html ,Keep exactly one <h1> stating the page topic; change any others to <h2>.
+Medium,Duplicate title,http://pibmglobal.com/admission.html,Write a unique <title> that describes only this page.
+Medium,Duplicate meta description,http://pibmglobal.com/admission.html,Write a unique meta description for this page.
+Medium,2 H1 headings,http://pibmglobal.com/admission.html,Keep exactly one <h1> stating the page topic; change any others to <h2>.
+Medium,Duplicate title,https://pibmglobal.com/recruiter.html ,Write a unique <title> that describes only this page.
+Medium,Meta description missing,https://pibmglobal.com/recruiter.html ,"Add <meta name=""description"" content=""...""> up to 155 characters with a clear call to action."
+Medium,0 H1 headings,https://pibmglobal.com/recruiter.html ,Keep exactly one <h1> stating the page topic; change any others to <h2>.
+Medium,Thin content (under 300 words),https://pibmglobal.com/recruiter.html ,"Review the page. Add useful content, or merge and 301 redirect it if it has no search purpose."
+Medium,Duplicate title,https://pibmglobal.com/index.html,Write a unique <title> that describes only this page.
+Medium,Duplicate meta description,https://pibmglobal.com/index.html,Write a unique meta description for this page.
+Medium,2 H1 headings,https://pibmglobal.com/index.html,Keep exactly one <h1> stating the page topic; change any others to <h2>.
+Low,Title over 60 characters,https://pibmglobal.com/,"Shorten the <title> to 60 characters or fewer, keeping the main keyword first."
+Low,43 images without alt text,https://pibmglobal.com/,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,8 images without alt text,https://pibmglobal.com/about-us.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,9 images without alt text,https://pibmglobal.com/management.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,4 images without alt text,https://pibmglobal.com/values-beliefs.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,No JSON-LD schema,https://pibmglobal.com/values-beliefs.html,Add JSON-LD schema that matches the visible content of the page type.
+Low,15 images without alt text,https://pibmglobal.com/faculty.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,No JSON-LD schema,https://pibmglobal.com/faculty.html,Add JSON-LD schema that matches the visible content of the page type.
+Low,11 images without alt text,https://pibmglobal.com/recognitions.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,Title over 60 characters,https://pibmglobal.com/affliations-collaborations.html,"Shorten the <title> to 60 characters or fewer, keeping the main keyword first."
+Low,11 images without alt text,https://pibmglobal.com/affliations-collaborations.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,12 images without alt text,https://pibmglobal.com/international-mba-in-usa.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,No JSON-LD schema,https://pibmglobal.com/international-mba-in-usa.html,Add JSON-LD schema that matches the visible content of the page type.
+Low,Title over 60 characters,https://pibmglobal.com/global-joint-degree-program.html,"Shorten the <title> to 60 characters or fewer, keeping the main keyword first."
+Low,Title over 60 characters,https://pibmglobal.com/gjdp-with-lawrence-technological-university.html,"Shorten the <title> to 60 characters or fewer, keeping the main keyword first."
+Low,58 images without alt text,https://pibmglobal.com/gjdp-with-lawrence-technological-university.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,Title over 60 characters,https://pibmglobal.com/gjdp-with-alliant-international-university.html,"Shorten the <title> to 60 characters or fewer, keeping the main keyword first."
+Low,2 images without alt text,https://pibmglobal.com/global-skills.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,33 images without alt text,https://pibmglobal.com/internships.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,No JSON-LD schema,https://pibmglobal.com/international-collaboration.html,Add JSON-LD schema that matches the visible content of the page type.
+Low,13 images without alt text,https://pibmglobal.com/IELTS-Exam-Training.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,21 images without alt text,https://pibmglobal.com/certifications-and-workshops.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,1 images without alt text,https://pibmglobal.com/admission.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,11 images without alt text,https://pibmglobal.com/visa-assistance.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,No JSON-LD schema,https://pibmglobal.com/visa-assistance.html,Add JSON-LD schema that matches the visible content of the page type.
+Low,No JSON-LD schema,https://pibmglobal.com/placements.html,Add JSON-LD schema that matches the visible content of the page type.
+Low,31 images without alt text,https://pibmglobal.com/recruiter.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,No JSON-LD schema,https://pibmglobal.com/recruiter.html,Add JSON-LD schema that matches the visible content of the page type.
+Low,1 images without alt text,https://pibmglobal.com/contact.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,No JSON-LD schema,https://pibmglobal.com/contact.html,Add JSON-LD schema that matches the visible content of the page type.
+Low,4 images without alt text,https://pibmglobal.com/california-state-university-chico.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,4 images without alt text,https://pibmglobal.com/california-state-university-san-bernardino.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,4 images without alt text,https://pibmglobal.com/cardiff-metropolitan-university-uk.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,4 images without alt text,https://pibmglobal.com/clark-university-uk.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,1 images without alt text,https://pibmglobal.com/kedge-business-school-france.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,4 images without alt text,https://pibmglobal.com/lawrence-technological-university.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,1 images without alt text,https://pibmglobal.com/montpellier-business-school-france.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,1 images without alt text,https://pibmglobal.com/rennes-school-of-business-france.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,3 images without alt text,https://pibmglobal.com/ubi-business-school-belgium.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,1 images without alt text,https://pibmglobal.com/admission.html ,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,Title over 60 characters,http://pibmglobal.com/admission.html,"Shorten the <title> to 60 characters or fewer, keeping the main keyword first."
+Low,43 images without alt text,http://pibmglobal.com/admission.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,31 images without alt text,https://pibmglobal.com/recruiter.html ,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,No JSON-LD schema,https://pibmglobal.com/recruiter.html ,Add JSON-LD schema that matches the visible content of the page type.
+Low,Title over 60 characters,https://pibmglobal.com/index.html,"Shorten the <title> to 60 characters or fewer, keeping the main keyword first."
+Low,43 images without alt text,https://pibmglobal.com/index.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
