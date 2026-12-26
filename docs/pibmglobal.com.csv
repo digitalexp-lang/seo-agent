@@ -1,0 +1,123 @@
+﻿priority,issue,url
+High,Page returns status 0,https://pibmglobal.com/recruiter.html
+High,Page returns status 0,https://pibmglobal.com/california-state-university-san-bernardino.html
+High,Page returns status 0,https://pibmglobal.com/admission.html 
+High,Page returns status 500,https://pibmglobal.com/index.aspx
+Medium,Duplicate title,https://pibmglobal.com/
+Medium,Duplicate meta description,https://pibmglobal.com/
+Medium,2 H1 headings,https://pibmglobal.com/
+Medium,0 H1 headings,https://pibmglobal.com/about-us.html
+Medium,0 H1 headings,https://pibmglobal.com/vision-mission.html
+Medium,Thin content (under 300 words),https://pibmglobal.com/vision-mission.html
+Medium,0 H1 headings,https://pibmglobal.com/management.html
+Medium,Duplicate title,https://pibmglobal.com/values-beliefs.html
+Medium,Meta description missing,https://pibmglobal.com/values-beliefs.html
+Medium,0 H1 headings,https://pibmglobal.com/values-beliefs.html
+Medium,Thin content (under 300 words),https://pibmglobal.com/values-beliefs.html
+Medium,Duplicate title,https://pibmglobal.com/faculty.html
+Medium,Meta description missing,https://pibmglobal.com/faculty.html
+Medium,0 H1 headings,https://pibmglobal.com/faculty.html
+Medium,Thin content (under 300 words),https://pibmglobal.com/faculty.html
+Medium,0 H1 headings,https://pibmglobal.com/recognitions.html
+Medium,Thin content (under 300 words),https://pibmglobal.com/recognitions.html
+Medium,0 H1 headings,https://pibmglobal.com/affliations-collaborations.html
+Medium,Thin content (under 300 words),https://pibmglobal.com/affliations-collaborations.html
+Medium,Duplicate title,https://pibmglobal.com/international-mba-in-usa.html
+Medium,Meta description missing,https://pibmglobal.com/international-mba-in-usa.html
+Medium,0 H1 headings,https://pibmglobal.com/international-mba-in-usa.html
+Medium,0 H1 headings,https://pibmglobal.com/global-joint-degree-program.html
+Medium,0 H1 headings,https://pibmglobal.com/gjdp-with-lawrence-technological-university.html
+Medium,0 H1 headings,https://pibmglobal.com/gjdp-with-university-of-bridgeport.html
+Medium,Duplicate meta description,https://pibmglobal.com/gjdp-with-alliant-international-university.html
+Medium,0 H1 headings,https://pibmglobal.com/gjdp-with-alliant-international-university.html
+Medium,0 H1 headings,https://pibmglobal.com/global-skills.html
+Medium,Thin content (under 300 words),https://pibmglobal.com/global-skills.html
+Medium,0 H1 headings,https://pibmglobal.com/internships.html
+Medium,Meta description missing,https://pibmglobal.com/international-collaboration.html
+Medium,Duplicate meta description,https://pibmglobal.com/IELTS-Exam-Training.html
+Medium,0 H1 headings,https://pibmglobal.com/IELTS-Exam-Training.html
+Medium,0 H1 headings,https://pibmglobal.com/certifications-and-workshops.html
+Medium,0 H1 headings,https://pibmglobal.com/admission.html
+Medium,Duplicate title,https://pibmglobal.com/visa-assistance.html
+Medium,Meta description missing,https://pibmglobal.com/visa-assistance.html
+Medium,Duplicate title,https://pibmglobal.com/placements.html
+Medium,Meta description missing,https://pibmglobal.com/placements.html
+Medium,0 H1 headings,https://pibmglobal.com/placements.html
+Medium,Thin content (under 300 words),https://pibmglobal.com/placements.html
+Medium,Duplicate title,https://pibmglobal.com/contact.html
+Medium,Meta description missing,https://pibmglobal.com/contact.html
+Medium,0 H1 headings,https://pibmglobal.com/contact.html
+Medium,Thin content (under 300 words),https://pibmglobal.com/contact.html
+Medium,Duplicate title,https://pibmglobal.com/index.html
+Medium,Duplicate meta description,https://pibmglobal.com/index.html
+Medium,2 H1 headings,https://pibmglobal.com/index.html
+Medium,Meta description missing,https://pibmglobal.com/california-state-university-chico.html
+Medium,0 H1 headings,https://pibmglobal.com/california-state-university-chico.html
+Medium,Meta description missing,https://pibmglobal.com/cardiff-metropolitan-university-uk.html
+Medium,0 H1 headings,https://pibmglobal.com/cardiff-metropolitan-university-uk.html
+Medium,Meta description missing,https://pibmglobal.com/clark-university-uk.html
+Medium,0 H1 headings,https://pibmglobal.com/clark-university-uk.html
+Medium,Meta description missing,https://pibmglobal.com/international-school-of-management-germany.html
+Medium,0 H1 headings,https://pibmglobal.com/international-school-of-management-germany.html
+Medium,Meta description missing,https://pibmglobal.com/kedge-business-school-france.html
+Medium,0 H1 headings,https://pibmglobal.com/kedge-business-school-france.html
+Medium,Meta description missing,https://pibmglobal.com/lawrence-technological-university.html
+Medium,0 H1 headings,https://pibmglobal.com/lawrence-technological-university.html
+Medium,Meta description missing,https://pibmglobal.com/montpellier-business-school-france.html
+Medium,0 H1 headings,https://pibmglobal.com/montpellier-business-school-france.html
+Medium,Meta description missing,https://pibmglobal.com/rennes-school-of-business-france.html
+Medium,0 H1 headings,https://pibmglobal.com/rennes-school-of-business-france.html
+Medium,Meta description missing,https://pibmglobal.com/sbs-swiss-business-school-switzerland.html
+Medium,0 H1 headings,https://pibmglobal.com/sbs-swiss-business-school-switzerland.html
+Medium,Meta description missing,https://pibmglobal.com/ubi-business-school-belgium.html
+Medium,0 H1 headings,https://pibmglobal.com/ubi-business-school-belgium.html
+Medium,Duplicate title,http://pibmglobal.com/admission.html
+Medium,Duplicate meta description,http://pibmglobal.com/admission.html
+Medium,2 H1 headings,http://pibmglobal.com/admission.html
+Medium,Duplicate title,https://pibmglobal.com/recruiter.html 
+Medium,Meta description missing,https://pibmglobal.com/recruiter.html 
+Medium,0 H1 headings,https://pibmglobal.com/recruiter.html 
+Medium,Thin content (under 300 words),https://pibmglobal.com/recruiter.html 
+Low,Title over 60 characters,https://pibmglobal.com/
+Low,43 images without alt text,https://pibmglobal.com/
+Low,8 images without alt text,https://pibmglobal.com/about-us.html
+Low,2 images without alt text,https://pibmglobal.com/vision-mission.html
+Low,9 images without alt text,https://pibmglobal.com/management.html
+Low,4 images without alt text,https://pibmglobal.com/values-beliefs.html
+Low,No JSON-LD schema,https://pibmglobal.com/values-beliefs.html
+Low,15 images without alt text,https://pibmglobal.com/faculty.html
+Low,No JSON-LD schema,https://pibmglobal.com/faculty.html
+Low,11 images without alt text,https://pibmglobal.com/recognitions.html
+Low,Title over 60 characters,https://pibmglobal.com/affliations-collaborations.html
+Low,11 images without alt text,https://pibmglobal.com/affliations-collaborations.html
+Low,12 images without alt text,https://pibmglobal.com/international-mba-in-usa.html
+Low,No JSON-LD schema,https://pibmglobal.com/international-mba-in-usa.html
+Low,Title over 60 characters,https://pibmglobal.com/global-joint-degree-program.html
+Low,Title over 60 characters,https://pibmglobal.com/gjdp-with-lawrence-technological-university.html
+Low,58 images without alt text,https://pibmglobal.com/gjdp-with-lawrence-technological-university.html
+Low,Title over 60 characters,https://pibmglobal.com/gjdp-with-alliant-international-university.html
+Low,2 images without alt text,https://pibmglobal.com/global-skills.html
+Low,33 images without alt text,https://pibmglobal.com/internships.html
+Low,No JSON-LD schema,https://pibmglobal.com/international-collaboration.html
+Low,13 images without alt text,https://pibmglobal.com/IELTS-Exam-Training.html
+Low,21 images without alt text,https://pibmglobal.com/certifications-and-workshops.html
+Low,1 images without alt text,https://pibmglobal.com/admission.html
+Low,11 images without alt text,https://pibmglobal.com/visa-assistance.html
+Low,No JSON-LD schema,https://pibmglobal.com/visa-assistance.html
+Low,No JSON-LD schema,https://pibmglobal.com/placements.html
+Low,1 images without alt text,https://pibmglobal.com/contact.html
+Low,No JSON-LD schema,https://pibmglobal.com/contact.html
+Low,Title over 60 characters,https://pibmglobal.com/index.html
+Low,43 images without alt text,https://pibmglobal.com/index.html
+Low,4 images without alt text,https://pibmglobal.com/california-state-university-chico.html
+Low,4 images without alt text,https://pibmglobal.com/cardiff-metropolitan-university-uk.html
+Low,4 images without alt text,https://pibmglobal.com/clark-university-uk.html
+Low,1 images without alt text,https://pibmglobal.com/kedge-business-school-france.html
+Low,4 images without alt text,https://pibmglobal.com/lawrence-technological-university.html
+Low,1 images without alt text,https://pibmglobal.com/montpellier-business-school-france.html
+Low,1 images without alt text,https://pibmglobal.com/rennes-school-of-business-france.html
+Low,3 images without alt text,https://pibmglobal.com/ubi-business-school-belgium.html
+Low,Title over 60 characters,http://pibmglobal.com/admission.html
+Low,43 images without alt text,http://pibmglobal.com/admission.html
+Low,31 images without alt text,https://pibmglobal.com/recruiter.html 
+Low,No JSON-LD schema,https://pibmglobal.com/recruiter.html 

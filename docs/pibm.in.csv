@@ -1,0 +1,148 @@
+﻿priority,issue,url
+High,Page returns status 0,https://www.pibm.in/vision-mission.html
+High,Page returns status 0,https://www.pibm.in/13th-convocation-2023.html
+High,Page returns status 0,https://www.pibm.in/business-conclave-2022.html
+Medium,Duplicate title,https://pibm.in/
+Medium,Duplicate meta description,https://pibm.in/
+Medium,Duplicate title,https://www.pibm.in/
+Medium,Duplicate meta description,https://www.pibm.in/
+Medium,Meta description missing,https://www.pibm.in/15th-annual-convocation-ceremony.html
+Medium,Meta description missing,https://www.pibm.in/career-conclave-2025.html
+Medium,Thin content (under 300 words),https://www.pibm.in/career-conclave-2025.html
+Medium,Meta description missing,https://www.pibm.in/niti_manthan_updated.html
+Medium,0 H1 headings,https://www.pibm.in/niti_manthan_updated.html
+Medium,Canonical missing,https://www.pibm.in/niti_manthan_updated.html
+Medium,Thin content (under 300 words),https://www.pibm.in/niti_manthan_updated.html
+Medium,Thin content (under 300 words),https://www.pibm.in/pibm-bba-course.html
+Medium,Meta description missing,https://www.pibm.in/pibm-blog.html
+Medium,Thin content (under 300 words),https://www.pibm.in/profile-oriented-training.html
+Medium,Duplicate title,https://www.pibm.in/Index.aspx
+Medium,Duplicate meta description,https://www.pibm.in/Index.aspx
+Medium,Thin content (under 300 words),https://www.pibm.in/corporate-interface.html
+Medium,Thin content (under 300 words),https://www.pibm.in/international-conference-2021.html
+Medium,Meta description missing,https://www.pibm.in/NAAC-Governing-Body.html
+Medium,Thin content (under 300 words),https://www.pibm.in/NAAC-Governing-Body.html
+Medium,Thin content (under 300 words),https://www.pibm.in/core-values.html
+Medium,Thin content (under 300 words),https://www.pibm.in/fee-structure.html
+Medium,Thin content (under 300 words),https://www.pibm.in/mba-and-pgdm-admissions.html
+Medium,Thin content (under 300 words),https://www.pibm.in/ranking-recognitions.html
+Medium,Thin content (under 300 words),https://www.pibm.in/alumni-meet-2019.html
+Medium,Thin content (under 300 words),https://www.pibm.in/ceo-charisma-2022.html
+Medium,Thin content (under 300 words),https://www.pibm.in/ceo-charisma-series-2.html
+Medium,Thin content (under 300 words),https://www.pibm.in/ceo-charisma-series.html
+Medium,Thin content (under 300 words),https://www.pibm.in/ceos.html
+Medium,Thin content (under 300 words),https://www.pibm.in/cgthon-season-2-2021.html
+Medium,Thin content (under 300 words),https://www.pibm.in/convocation-2019.html
+Medium,Thin content (under 300 words),https://www.pibm.in/digilytics-2022.html
+Medium,Thin content (under 300 words),https://www.pibm.in/e-novus-2019.html
+Medium,Thin content (under 300 words),https://www.pibm.in/estate-ground-2020.html
+Medium,Thin content (under 300 words),https://www.pibm.in/fmcg-day-2018.html
+Medium,Thin content (under 300 words),https://www.pibm.in/fmcg-day.html
+Medium,Thin content (under 300 words),https://www.pibm.in/global-business-trends.html
+Medium,Thin content (under 300 words),https://www.pibm.in/innovating-retail.html
+Low,78 images without alt text,https://pibm.in/
+Low,78 images without alt text,https://www.pibm.in/
+Low,No JSON-LD schema,https://www.pibm.in/15th-annual-convocation-ceremony.html
+Low,1 images without alt text,https://www.pibm.in/about-pibm.html
+Low,No JSON-LD schema,https://www.pibm.in/about-pibm.html
+Low,No JSON-LD schema,https://www.pibm.in/career-conclave-2025.html
+Low,1 images without alt text,https://www.pibm.in/corporate-events.html
+Low,1 images without alt text,https://www.pibm.in/corporate-feedback.html
+Low,No JSON-LD schema,https://www.pibm.in/corporate-feedback.html
+Low,1 images without alt text,https://www.pibm.in/gearing-placements.html
+Low,No JSON-LD schema,https://www.pibm.in/gearing-placements.html
+Low,1 images without alt text,https://www.pibm.in/news-events.html
+Low,No JSON-LD schema,https://www.pibm.in/news-events.html
+Low,1 images without alt text,https://www.pibm.in/niti_manthan_updated.html
+Low,No JSON-LD schema,https://www.pibm.in/niti_manthan_updated.html
+Low,Title over 60 characters,https://www.pibm.in/pibm-bba-course.html
+Low,1 images without alt text,https://www.pibm.in/pibm-bba-course.html
+Low,1 images without alt text,https://www.pibm.in/pibm-blog.html
+Low,No JSON-LD schema,https://www.pibm.in/pibm-blog.html
+Low,1 images without alt text,https://www.pibm.in/profile-oriented-training.html
+Low,No JSON-LD schema,https://www.pibm.in/profile-oriented-training.html
+Low,81 images without alt text,https://www.pibm.in/student-testimonials.html
+Low,No JSON-LD schema,https://www.pibm.in/student-testimonials.html
+Low,1 images without alt text,https://www.pibm.in/training-for-mba-pgdm-courses.html
+Low,No JSON-LD schema,https://www.pibm.in/training-for-mba-pgdm-courses.html
+Low,78 images without alt text,https://www.pibm.in/Index.aspx
+Low,1 images without alt text,https://www.pibm.in/corporate-interface.html
+Low,1 images without alt text,https://www.pibm.in/international-conference-2019.html
+Low,No JSON-LD schema,https://www.pibm.in/international-conference-2019.html
+Low,1 images without alt text,https://www.pibm.in/international-conference-2021.html
+Low,No JSON-LD schema,https://www.pibm.in/international-conference-2021.html
+Low,1 images without alt text,https://www.pibm.in/international-conference.html
+Low,No JSON-LD schema,https://www.pibm.in/international-conference.html
+Low,1 images without alt text,https://www.pibm.in/NAAC-Governing-Body.html
+Low,No JSON-LD schema,https://www.pibm.in/NAAC-Governing-Body.html
+Low,1 images without alt text,https://www.pibm.in/advisory-board.html
+Low,No JSON-LD schema,https://www.pibm.in/advisory-board.html
+Low,1 images without alt text,https://www.pibm.in/core-values.html
+Low,No JSON-LD schema,https://www.pibm.in/core-values.html
+Low,Title over 60 characters,https://www.pibm.in/courses.html
+Low,1 images without alt text,https://www.pibm.in/courses.html
+Low,1 images without alt text,https://www.pibm.in/fee-structure.html
+Low,1 images without alt text,https://www.pibm.in/international-collaboration.html
+Low,No JSON-LD schema,https://www.pibm.in/international-collaboration.html
+Low,1 images without alt text,https://www.pibm.in/management.html
+Low,No JSON-LD schema,https://www.pibm.in/management.html
+Low,1 images without alt text,https://www.pibm.in/mba-and-pgdm-admissions.html
+Low,No JSON-LD schema,https://www.pibm.in/mba-and-pgdm-admissions.html
+Low,1 images without alt text,https://www.pibm.in/ranking-recognitions.html
+Low,No JSON-LD schema,https://www.pibm.in/ranking-recognitions.html
+Low,1 images without alt text,https://www.pibm.in/trainers.html
+Low,No JSON-LD schema,https://www.pibm.in/trainers.html
+Low,1 images without alt text,https://www.pibm.in/11th-convocation-2022.html
+Low,No JSON-LD schema,https://www.pibm.in/11th-convocation-2022.html
+Low,1 images without alt text,https://www.pibm.in/12th-convocation-2022.html
+Low,No JSON-LD schema,https://www.pibm.in/12th-convocation-2022.html
+Low,1 images without alt text,https://www.pibm.in/14th-convocation-2024.html
+Low,No JSON-LD schema,https://www.pibm.in/14th-convocation-2024.html
+Low,1 images without alt text,https://www.pibm.in/alumni-meet-2019.html
+Low,No JSON-LD schema,https://www.pibm.in/alumni-meet-2019.html
+Low,1 images without alt text,https://www.pibm.in/ballad-of-cxos-2020.html
+Low,No JSON-LD schema,https://www.pibm.in/ballad-of-cxos-2020.html
+Low,1 images without alt text,https://www.pibm.in/ceo-charisma-2022.html
+Low,No JSON-LD schema,https://www.pibm.in/ceo-charisma-2022.html
+Low,Title over 60 characters,https://www.pibm.in/ceo-charisma-series-1.html
+Low,1 images without alt text,https://www.pibm.in/ceo-charisma-series-1.html
+Low,No JSON-LD schema,https://www.pibm.in/ceo-charisma-series-1.html
+Low,Title over 60 characters,https://www.pibm.in/ceo-charisma-series-2.html
+Low,1 images without alt text,https://www.pibm.in/ceo-charisma-series-2.html
+Low,No JSON-LD schema,https://www.pibm.in/ceo-charisma-series-2.html
+Low,1 images without alt text,https://www.pibm.in/ceo-charisma-series.html
+Low,No JSON-LD schema,https://www.pibm.in/ceo-charisma-series.html
+Low,1 images without alt text,https://www.pibm.in/ceos.html
+Low,No JSON-LD schema,https://www.pibm.in/ceos.html
+Low,1 images without alt text,https://www.pibm.in/cgthon-2020.html
+Low,No JSON-LD schema,https://www.pibm.in/cgthon-2020.html
+Low,1 images without alt text,https://www.pibm.in/cgthon-season-2-2021.html
+Low,No JSON-LD schema,https://www.pibm.in/cgthon-season-2-2021.html
+Low,1 images without alt text,https://www.pibm.in/convocation-2019.html
+Low,No JSON-LD schema,https://www.pibm.in/convocation-2019.html
+Low,1 images without alt text,https://www.pibm.in/corporate-guests.html
+Low,1 images without alt text,https://www.pibm.in/corporate-panel.html
+Low,1 images without alt text,https://www.pibm.in/digilytics-2022.html
+Low,No JSON-LD schema,https://www.pibm.in/digilytics-2022.html
+Low,1 images without alt text,https://www.pibm.in/digimarcon-2020.html
+Low,No JSON-LD schema,https://www.pibm.in/digimarcon-2020.html
+Low,1 images without alt text,https://www.pibm.in/e-novus-2019.html
+Low,No JSON-LD schema,https://www.pibm.in/e-novus-2019.html
+Low,1 images without alt text,https://www.pibm.in/estate-ground-2020.html
+Low,No JSON-LD schema,https://www.pibm.in/estate-ground-2020.html
+Low,1 images without alt text,https://www.pibm.in/fintech-colloquium.html
+Low,No JSON-LD schema,https://www.pibm.in/fintech-colloquium.html
+Low,1 images without alt text,https://www.pibm.in/fmcg-day-2018.html
+Low,No JSON-LD schema,https://www.pibm.in/fmcg-day-2018.html
+Low,1 images without alt text,https://www.pibm.in/fmcg-day.html
+Low,No JSON-LD schema,https://www.pibm.in/fmcg-day.html
+Low,1 images without alt text,https://www.pibm.in/global-business-trends.html
+Low,No JSON-LD schema,https://www.pibm.in/global-business-trends.html
+Low,1 images without alt text,https://www.pibm.in/innovating-retail.html
+Low,No JSON-LD schema,https://www.pibm.in/innovating-retail.html
+Low,1 images without alt text,https://www.pibm.in/insure-quest.html
+Low,No JSON-LD schema,https://www.pibm.in/insure-quest.html
+Low,1 images without alt text,https://www.pibm.in/international-conference-2020.html
+Low,No JSON-LD schema,https://www.pibm.in/international-conference-2020.html
+Low,1 images without alt text,https://www.pibm.in/international-conference-2022.html
+Low,No JSON-LD schema,https://www.pibm.in/international-conference-2022.html
