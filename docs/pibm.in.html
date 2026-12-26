@@ -1,1 +1,88 @@
-<meta charset=utf-8><meta name=viewport content='width=device-width'><title>pibm.in</title><body style='font-family:sans-serif;max-width:800px;margin:auto;padding:16px'><h1>pibm.in</h1><p>2026-12-24</p><pre style='white-space:pre-wrap'>Run failed: Invalid header value b&#x27;\nAQ.Ab8RN6KkI32Rtsc5kl_PZ2_wjD2U7lS-P_Ibvx9qO9hddVMDpg&#x27;</pre>
+<meta charset=utf-8><meta name=viewport content='width=device-width'><title>pibm.in</title><body style='font-family:sans-serif;max-width:800px;margin:auto;padding:16px'><h1>pibm.in</h1><p>2026-12-26</p><pre style='white-space:pre-wrap'># Comprehensive SEO, AEO &amp; GEO Audit Report
+
+**Audited URL:** [https://pibm.in/](https://pibm.in/) (Redirects to `https://www.pibm.in/`)  
+**Audit Scope:** Technical SEO, On-Page SEO, Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), Schema markup, and Content structure.
+
+---
+
+## Executive Summary &amp; Overall Score
+
+| Metric | Score / Status | Notes |
+| :--- | :--- | :--- |
+| **Overall SEO Score** | **78 / 100** | Strong authority, rankings, and content depth, but let down by canonicalization redirect quirks, missing structured data on key entities, and widespread missing image alt attributes. |
+| **Technical SEO** | **75/100** | Redirects from root `pibm.in` to `www.pibm.in` function. 78 images lack alt text. |
+| **On-Page &amp; Content SEO** | **85/100** | Excellent keyword optimization, comprehensive program breakdowns, and robust trust signals (NAAC, NBA, NIRF). |
+| **AEO (Answer Engine Readiness)** | **70/100** | FAQ section present in text, but lacks proper `FAQPage` JSON-schema markup for AI bots &amp; voice search snippet extraction. |
+| **GEO (Generative Engine Optimization)** | **75/100** | Good factual brand entities and curriculum details, but lacks clear citation-ready definitions, bulleted program summaries, and Organization/College structured data. |
+
+---
+
+## Top Priority Issues Ranked by Impact
+
+### 1. Missing Structured Data (College / EducationalOrganization &amp; FAQ Schema)
+* **Impact:** **High (AEO / GEO / Rich Results)**
+* **Evidence:** The page currently has 8 schema blocks, but lacks a complete `CollegeOrUniversity` / `EducationalOrganization` schema and an `FAQPage` schema markup for the extensive FAQ section at the bottom.
+* **Fix:** Implement comprehensive JSON-LD markup detailing courses, accreditations, and FAQs.
+
+### 2. 78 Images Lacking Alt Text
+* **Impact:** **Medium (Accessibility &amp; Image SEO)**
+* **Evidence:** Automated audit detected 78 images without `alt` attributes across the homepage.
+* **Fix:** Add descriptive alt attributes to all faculty, campus, logo, and recruiter images.
+
+### 3. Missing Explicit Self-Referencing Canonical Tag on Homepage
+* **Impact:** **Medium (Indexation &amp; Crawl Efficiency)**
+* **Evidence:** Initial inspection showed missing canonical tags before the redirect resolved to `www.pibm.in`.
+* **Fix:** Ensure all pages explicitly declare `&lt;link rel=&quot;canonical&quot; href=&quot;https://www.pibm.in/&quot; /&gt;`.
+
+---
+
+## Ready-to-Paste Code Fixes
+
+### 1. Recommended Title &amp; Meta Description Tags
+```html
+&lt;title&gt;PIBM: Business School in Pune | B School in Pune, India&lt;/title&gt;
+&lt;meta name=&quot;description&quot; content=&quot;PIBM, a premier Business School in Pune, India, offers the Best MBA &amp; PGDM courses. NAAC, NBA, and AIU accredited programs. One of the top B-schools with best ROI.&quot; /&gt;
+&lt;link rel=&quot;canonical&quot; href=&quot;https://www.pibm.in/&quot; /&gt;
+```
+
+### 2. Optimized H1 Tag
+```html
+&lt;h1&gt;Top MBA &amp; PGDM College in Pune&lt;/h1&gt;
+```
+
+### 3. JSON-LD Structured Data (`EducationalOrganization` &amp; `FAQPage`)
+Paste this JSON-LD script into the `&lt;head&gt;` of your homepage:
+
+```json
+{
+  &quot;@context&quot;: &quot;https://schema.org&quot;,
+  &quot;@graph&quot;: [
+    {
+      &quot;@type&quot;: &quot;CollegeOrUniversity&quot;,
+      &quot;name&quot;: &quot;Pune Institute of Business Management (PIBM)&quot;,
+      &quot;url&quot;: &quot;https://www.pibm.in/&quot;
+    },
+    {
+      &quot;@type&quot;: &quot;FAQPage&quot;,
+      &quot;mainEntity&quot;: [
+        {
+          &quot;@type&quot;: &quot;Question&quot;,
+          &quot;name&quot;: &quot;What programs does PIBM offer?&quot;,
+          &quot;acceptedAnswer&quot;: {
+            &quot;@type&quot;: &quot;Answer&quot;,
+            &quot;text&quot;: &quot;PIBM offers 2-Years Full-Time PG Programs including PGDM, MBA, MBA in FinTech, MBA in Project Management, PGDM Hybrid, and Joint Degree Programs, as well as BBA programs.&quot;
+          }
+        }
+      ]
+    }
+  ]
+}
+```
+
+---
+
+## Internal Linking &amp; Content Architecture Recommendations
+
+1. **Silo Structure for Programs:** Ensure clear parent-child linking between the homepage and dedicated program landing pages.
+2. **Blog &amp; Knowledge Hub Integration:** Link recent thought leadership articles (e.g., *Last 15 Days to CAT Strategy*, *International MBA vs Global Joint Degree*) directly from relevant program pages to boost topical authority and contextual internal PageRank flow.
+3. **Recruiter Hub Page:** Create a dedicated landing page summarizing corporate partnerships, placement statistics, and alumni success stories to capture high-intent informational and commercial queries.</pre>

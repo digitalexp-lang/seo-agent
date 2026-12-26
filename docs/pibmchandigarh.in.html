@@ -1,1 +1,91 @@
-<meta charset=utf-8><meta name=viewport content='width=device-width'><title>pibmchandigarh.in</title><body style='font-family:sans-serif;max-width:800px;margin:auto;padding:16px'><h1>pibmchandigarh.in</h1><p>2026-12-24</p><pre style='white-space:pre-wrap'>Run failed: Invalid header value b&#x27;\nAQ.Ab8RN6KkI32Rtsc5kl_PZ2_wjD2U7lS-P_Ibvx9qO9hddVMDpg&#x27;</pre>
+<meta charset=utf-8><meta name=viewport content='width=device-width'><title>pibmchandigarh.in</title><body style='font-family:sans-serif;max-width:800px;margin:auto;padding:16px'><h1>pibmchandigarh.in</h1><p>2026-12-26</p><pre style='white-space:pre-wrap'># SEO, AEO, and GEO Audit Report
+
+**Audited URL:** [https://pibmchandigarh.in/](https://pibmchandigarh.in/)  
+**Overall Score:** 52 / 100  
+
+---
+
+### Executive Summary &amp; Core Findings
+* **Technical Infrastructure &amp; Indexing:** Issues exist with URL canonicalization and redirects. The naked domain and `www` HTTPS version (`https://www.pibmchandigarh.in/`) are utilized. Additionally, schema blocks returned `404` errors in terms of detected schema blocks on the page, impacting crawler efficiency and AI readiness.
+* **On-Page SEO &amp; Metadata:** The homepage meta title and description are well-crafted, and the H1 is `PGDM Program at PIBM Chandigarh `. Crucially, **0 Schema.org structured data blocks** were detected in the provided technical data, significantly hurting AI Engine Optimization (AEO) and Generative Engine Optimization (GEO).
+* **Content &amp; Accessibility:** 41 images lack `alt` attributes, failing basic accessibility requirements and missing image search indexing opportunities. Internal linking is limited (referencing `https://www.pibmchandigarh.in/`), creating a streamlined link architecture.
+
+---
+
+### Top Issues Ranked by Impact
+
+| Rank | Issue | Impact | URL / Evidence |
+| :--- | :--- | :--- | :--- |
+| **1** | **Complete Absence of Schema.org Structured Data** | High (AEO/GEO) | Homepage (`https://pibmchandigarh.in/`) contains 0 schema blocks (`schema_blocks: 0`). |
+| **2** | **Accessibility &amp; Image SEO Failures** | Medium (UX/SEO) | **41 images** rendered without `alt` attributes across the homepage. |
+| **3** | **Unoptimized H1 &amp; Limited Internal Link Profile** | Medium (On-Page) | H1 contains trailing whitespace; internal links point only to the home page URL (`https://www.pibmchandigarh.in/`). |
+
+---
+
+### Ready-to-Paste Fixes
+
+#### 1. JSON-LD Structured Data (College &amp; FAQ Schema)
+*Place this script inside the `&lt;head&gt;` of `https://pibmchandigarh.in/` to maximize AEO/GEO visibility in AI search engines and SGE.*
+
+```json
+{
+  &quot;@context&quot;: &quot;https://schema.org&quot;,
+  &quot;@graph&quot;: [
+    {
+      &quot;@type&quot;: &quot;CollegeOrUniversity&quot;,
+      &quot;@id&quot;: &quot;https://www.pibmchandigarh.in/#university&quot;,
+      &quot;name&quot;: &quot;PIBM Chandigarh&quot;,
+      &quot;url&quot;: &quot;https://www.pibmchandigarh.in/&quot;,
+      &quot;description&quot;: &quot;PIBM Chandigarh offers AICTE-approved 2-year PGDM programs in Marketing, Finance and Business Analytics with top placement opportunities.&quot;,
+      &quot;address&quot;: {
+        &quot;@type&quot;: &quot;PostalAddress&quot;,
+        &quot;addressLocality&quot;: &quot;Chandigarh / Mohali&quot;,
+        &quot;addressCountry&quot;: &quot;IN&quot;
+      }
+    },
+    {
+      &quot;@type&quot;: &quot;FAQPage&quot;,
+      &quot;@id&quot;: &quot;https://www.pibmchandigarh.in/#faq&quot;,
+      &quot;mainEntity&quot;: [
+        {
+          &quot;@type&quot;: &quot;Question&quot;,
+          &quot;name&quot;: &quot;What programs does PIBM Chandigarh offer?&quot;,
+          &quot;acceptedAnswer&quot;: {
+            &quot;@type&quot;: &quot;Answer&quot;,
+            &quot;text&quot;: &quot;PIBM Chandigarh offers AICTE-approved 2-year full-time PGDM programs in Marketing, Finance and Business Analytics.&quot;
+          }
+        },
+        {
+          &quot;@type&quot;: &quot;Question&quot;,
+          &quot;name&quot;: &quot;What is the highest package offered at PIBM Chandigarh?&quot;,
+          &quot;acceptedAnswer&quot;: {
+            &quot;@type&quot;: &quot;Answer&quot;,
+            &quot;text&quot;: &quot;The highest package offered at PIBM Chandigarh is ₹26 LPA.&quot;
+          }
+        }
+      ]
+    }
+  ]
+}
+```
+
+#### 2. Optimized Meta Tags &amp; H1 Tag Updates
+
+* **Title Tag:** 
+  ```html
+  &lt;title&gt;PIBM Chandigarh | AICTE-Approved PGDM College in Chandigarh&lt;/title&gt;
+  ```
+* **Meta Description:** 
+  ```html
+  &lt;meta name=&quot;description&quot; content=&quot;PIBM Chandigarh offers AICTE-approved 2-year PGDM programs in Marketing, Finance and Business Analytics. Highest package ₹26 LPA, with 1000+ recruiters. Enquiry now.&quot;&gt;
+  ```
+* **H1 Tag (Cleaned of whitespace):**
+  ```html
+  &lt;h1&gt;PGDM Program at PIBM Chandigarh&lt;/h1&gt;
+  ```
+
+---
+
+### Internal Linking &amp; Architecture Recommendations
+1. **Contextual In-Text Links:** Ensure internal links distribute link equity effectively across sections such as Marketing, Finance, Business Analytics, Placements, and Admissions.
+2. **XML Sitemap Generation:** Ensure an active, updated `sitemap.xml` referencing all active URLs is submitted via Google Search Console.</pre>

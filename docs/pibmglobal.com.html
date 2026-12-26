@@ -1,1 +1,123 @@
-<meta charset=utf-8><meta name=viewport content='width=device-width'><title>pibmglobal.com</title><body style='font-family:sans-serif;max-width:800px;margin:auto;padding:16px'><h1>pibmglobal.com</h1><p>2026-12-24</p><pre style='white-space:pre-wrap'>Run failed: Invalid header value b&#x27;\nAQ.Ab8RN6KkI32Rtsc5kl_PZ2_wjD2U7lS-P_Ibvx9qO9hddVMDpg&#x27;</pre>
+<meta charset=utf-8><meta name=viewport content='width=device-width'><title>pibmglobal.com</title><body style='font-family:sans-serif;max-width:800px;margin:auto;padding:16px'><h1>pibmglobal.com</h1><p>2026-12-26</p><pre style='white-space:pre-wrap'># Comprehensive SEO, AEO, and GEO Audit for PIBM Global (pibmglobal.com)
+
+**Overall Performance Score:** **62 / 100**
+
+---
+
+## Executive Summary &amp; Findings
+
+PIBM Global (`https://pibmglobal.com/`) presents a compelling value proposition: international MBA pathways, joint degrees, and global university collaborations (USA, UK, etc.). However, its technical execution, on-page optimization, and modern discoverability have significant gaps that limit organic visibility.
+
+### Key Strengths:
+* **Clear Core Offerings:** Strong focus on international MBA programs, US/UK university partnerships (Lawrence Technological University, Bridgeport, Alliant, Clark, etc.), and specializations (Finance, Marketing, HR, Business Analytics, Operations).
+* **Structured Data Presence:** Multiple schema blocks are present on the homepage.
+* **Fast Response Time:** The server delivers content efficiently for the main domain.
+
+### Critical Weaknesses:
+* **Missing `robots.txt` &amp; Sitemap:** Standard crawl files returned 404 responses, hindering efficient crawler discovery.
+* **Multiple H1 Tags on Homepage:** The homepage features two competing `H1` tags, diluting keyword relevance.
+* **Severe Accessibility &amp; Image Optimization Failures:** 43 images on the homepage lack `alt` attributes.
+* **Missing Content on Sub-pages:** Key internal pages like `/international-collaboration.html` return status 0 / empty data with zero meta tags, canonicals, or H1s.
+
+---
+
+## Top Issues Ranked by Impact
+
+| Rank | Issue | Impact | Affected URL(s) | Evidence |
+| :--- | :--- | :--- | :--- | :--- |
+| **1** | **Missing Technical Infrastructure (`robots.txt` &amp; Sitemap)** | High | Entire Domain (`/robots.txt`, `/sitemap.xml`) | 404 Not Found on standard crawl files. |
+| **2** | **Multiple H1 Tags on Homepage** | High | `https://pibmglobal.com/` | Homepage contains two distinct `H1` tags. |
+| **3** | **Broken / Unoptimized Internal Pages** | High | `https://pibmglobal.com/international-collaboration.html` | Returns empty content, no title, no meta description, no H1, status 0. |
+| **4** | **43 Images Without `alt` Attributes** | Medium | `https://pibmglobal.com/` | 43 images lack alt text. |
+
+---
+
+## Ready-to-Paste Fixes &amp; Optimizations
+
+### 1. Homepage SEO Overhaul (Title, Meta Description, H1)
+
+* **Current Title:** `PIBM India | Best International MBA in USA | Global Collaborations`
+* **Optimized Title:** 
+```html
+&lt;title&gt;PIBM Global | International MBA &amp; Joint Degree Programs in USA &amp; UK&lt;/title&gt;
+```
+
+* **Current Meta Description:** `PIBM&#x27;s Global Collaborations in 9 countries &amp; 13 universities offer the premium International MBA Education experience in Business Leadership &amp; Management. Enrol Now.`
+* **Optimized Meta Description:** 
+```html
+&lt;meta name=&quot;description&quot; content=&quot;Enroll in PIBM Global&#x27;s International MBA programs with top universities in the USA and UK. Gain global leadership skills, joint degrees, and international exposure. Apply now!&quot; /&gt;
+```
+
+* **Optimized Single H1 Tag:**
+```html
+&lt;h1&gt;Shape Your Global Career with an International MBA in the USA &amp; UK&lt;/h1&gt;
+```
+
+---
+
+### 2. FAQ Section with JSON-LD
+
+Add this FAQ section to the homepage to provide clear structured data for search engines.
+
+#### HTML Markup:
+```html
+&lt;section class=&quot;faq-section&quot;&gt;
+  &lt;h2&gt;Frequently Asked Questions about PIBM Global MBA Programs&lt;/h2&gt;
+  &lt;div class=&quot;faq-item&quot;&gt;
+    &lt;h3&gt;What is the PIBM Global International MBA program?&lt;/h3&gt;
+    &lt;p&gt;PIBM Global offers students the opportunity to pursue an International MBA and Joint Degree programs in collaboration with top-ranked universities across the USA and UK, combining management training with international degrees.&lt;/p&gt;
+  &lt;/div&gt;
+  &lt;div class=&quot;faq-item&quot;&gt;
+    &lt;h3&gt;Which international universities are partnered with PIBM Global?&lt;/h3&gt;
+    &lt;p&gt;PIBM Global collaborates with prestigious institutions including Lawrence Technological University (Michigan), University of Bridgeport (Connecticut), Alliant International University (San Diego), Clark University (Massachusetts), University of Kent, and Cardiff Metropolitan University.&lt;/p&gt;
+  &lt;/div&gt;
+  &lt;div class=&quot;faq-item&quot;&gt;
+    &lt;h3&gt;What specializations are available in the International MBA?&lt;/h3&gt;
+    &lt;p&gt;Students can specialize in Finance, Marketing, Human Resources, Business Analytics, and Operations.&lt;/p&gt;
+  &lt;/div&gt;
+&lt;/section&gt;
+```
+
+#### JSON-LD FAQ Schema:
+```json
+{
+  &quot;@context&quot;: &quot;https://schema.org&quot;,
+  &quot;@type&quot;: &quot;FAQPage&quot;,
+  &quot;mainEntity&quot;: [
+    {
+      &quot;@type&quot;: &quot;Question&quot;,
+      &quot;name&quot;: &quot;What is the PIBM Global International MBA program?&quot;,
+      &quot;acceptedAnswer&quot;: {
+        &quot;@type&quot;: &quot;Answer&quot;,
+        &quot;text&quot;: &quot;PIBM Global offers students the opportunity to pursue an International MBA and Joint Degree programs in collaboration with top-ranked universities across the USA, UK, and other global destinations, combining rigorous management training with international degrees.&quot;
+      }
+    },
+    {
+      &quot;@type&quot;: &quot;Question&quot;,
+      &quot;name&quot;: &quot;Which international universities are partnered with PIBM Global?&quot;,
+      &quot;acceptedAnswer&quot;: {
+        &quot;@type&quot;: &quot;Answer&quot;,
+        &quot;text&quot;: &quot;PIBM Global collaborates with prestigious institutions including Lawrence Technological University (Michigan), University of Bridgeport (Connecticut), Alliant International University (San Diego), Clark University (Massachusetts), University of Kent, and Cardiff Metropolitan University.&quot;
+      }
+    },
+    {
+      &quot;@type&quot;: &quot;Question&quot;,
+      &quot;name&quot;: &quot;What specializations are available in the International MBA?&quot;,
+      &quot;acceptedAnswer&quot;: {
+        &quot;@type&quot;: &quot;Answer&quot;,
+        &quot;text&quot;: &quot;Students can specialize in Finance, Marketing, Human Resources, Business Analytics, and Operations.&quot;
+      }
+    }
+  ]
+}
+```
+
+---
+
+### 3. Internal Linking Strategy &amp; Architecture
+
+To resolve issues regarding unoptimized or empty sub-pages like `international-collaboration.html`, ensure all main navigation links point to fully populated URLs with proper anchor text.
+
+* **Recommended Internal Link Additions on Homepage:**
+  * Link the footer and main navigation directly to `/international-collaboration.html` with anchor text: `Explore Our International University Collaborations`.
+  * Create contextual links within program description paragraphs pointing to specific partner university pages (e.g., `&lt;a href=&quot;/international-collaboration.html&quot;&gt;US and UK university partners&lt;/a&gt;`).</pre>

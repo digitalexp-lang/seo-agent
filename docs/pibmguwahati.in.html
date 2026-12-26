@@ -1,1 +1,126 @@
-<meta charset=utf-8><meta name=viewport content='width=device-width'><title>pibmguwahati.in</title><body style='font-family:sans-serif;max-width:800px;margin:auto;padding:16px'><h1>pibmguwahati.in</h1><p>2026-12-24</p><pre style='white-space:pre-wrap'>Run failed: Invalid header value b&#x27;\nAQ.Ab8RN6KkI32Rtsc5kl_PZ2_wjD2U7lS-P_Ibvx9qO9hddVMDpg&#x27;</pre>
+<meta charset=utf-8><meta name=viewport content='width=device-width'><title>pibmguwahati.in</title><body style='font-family:sans-serif;max-width:800px;margin:auto;padding:16px'><h1>pibmguwahati.in</h1><p>2026-12-26</p><pre style='white-space:pre-wrap'># Comprehensive SEO, AEO, and GEO Audit Report
+
+**Audited URL:** `https://pibmguwahati.in/` (Resolved canonical: `https://www.pibmguwahati.in/`)  
+**Overall Performance Score:** **78 / 100**
+
+---
+
+## Executive Summary &amp; Findings
+PIBM Guwahati has a strong foundation on its homepage with clear value propositions, structured schema blocks (9 blocks), and clear headings. However, critical technical and optimization gaps hold it back from maximizing organic search traffic (SEO), voice search/AI answer engine visibility (AEO), and generative AI citation (GEO). 
+
+Specifically:
+1. **Robots.txt &amp; Sitemap:** Neither `robots.txt` nor `sitemap.xml` responded successfully (`404` errors), which can hinder efficient crawler discovery and indexing.
+2. **Canonical Mismatch:** The requested URL `https://pibmguwahati.in/` redirects/resolves to `https://www.pibmguwahati.in/`. Ensuring consistent redirection and self-referencing canonicals is crucial.
+3. **Missing Image Alt Text:** 2 images lack `alt` attributes, impacting accessibility and image search optimization.
+4. **Content &amp; Structured Data for AEO/GEO:** While schema is present, FAQ answers and institutional trust entities can be expanded to capture conversational AI queries.
+
+---
+
+## Top Issues Ranked by Impact
+
+| Rank | Issue | Impact | Evidence &amp; Details |
+| :--- | :--- | :--- | :--- |
+| **1** | Missing `robots.txt` and `sitemap.xml` | High (Technical SEO) | Both endpoints returned `404` status codes. Search engines lack explicit crawling directives and sitemap maps. |
+| **2** | Image Accessibility &amp; Alt Text | Medium (Accessibility/SEO) | 2 images lack `alt` tags on the homepage, missing out on image SEO opportunities. |
+| **3** | Non-Standard H1 Tag Formatting | Medium (On-Page SEO) | Current H1 contains trailing whitespace and redundant keywords: `Join PIBM Guwahati Campus - Top MBA College in Guwahati, Assam `. |
+| **4** | AEO/GEO Schema Expansion | Medium (AI/Voice Search) | Schema blocks exist but lack explicit `FAQPage` and `EducationalOrganization` deep properties required by LLMs and answer engines for direct citation. |
+
+---
+
+## Ready-to-Paste Fixes &amp; Optimizations
+
+### 1. Title, Meta Description &amp; H1
+* **Title Tag:**
+  ```html
+  &lt;title&gt;Top MBA College in Guwahati, Assam | PIBM Guwahati&lt;/title&gt;
+  ```
+* **Meta Description:**
+  ```html
+  &lt;meta name=&quot;description&quot; content=&quot;Join PIBM Guwahati, one of the top MBA colleges in Assam offering industry-focused MBA programs, certifications, internships, and strong placement support.&quot; /&gt;
+  ```
+* **H1 Tag:**
+  ```html
+  &lt;h1&gt;Top MBA College in Guwahati, Assam – PIBM Guwahati&lt;/h1&gt;
+  ```
+
+---
+
+### 2. FAQ Section &amp; Answers (Optimized for AEO / Voice Search)
+
+Add these exact Q&amp;A pairs in your FAQ section and within `FAQPage` JSON-LD schema:
+
+* **Q: What makes PIBM Guwahati one of the best MBA colleges in Assam?**  
+  *A: PIBM Guwahati brings the legacy of PIBM Pune to Northeast India, offering an AICTE-approved, ASTU-affiliated 2-year full-time MBA program with 100% Letter of Intent (LOI) at admission, 6 months of advanced training at the Pune campus, dual internships, and placement support across 1000+ national and global recruiters.*
+
+* **Q: What is the eligibility criteria for MBA admissions at PIBM Guwahati?**  
+  *A: Candidates must hold a graduation degree from a recognized university along with meeting PIBM’s internal selection process criteria.*
+
+* **Q: Does PIBM Guwahati provide placement assistance?**  
+  *A: Yes, PIBM Guwahati provides assured placement opportunities with access to over 1,000 corporate recruiters, backed by job-role specific training and 100% LOI at admission.*
+
+---
+
+### 3. JSON-LD Schema (`EducationalOrganization` &amp; `FAQPage`)
+
+Paste this updated schema block into the `&lt;head&gt;` of your homepage:
+
+```json
+{
+  &quot;@context&quot;: &quot;https://schema.org&quot;,
+  &quot;@graph&quot;: [
+    {
+      &quot;@type&quot;: &quot;EducationalOrganization&quot;,
+      &quot;@id&quot;: &quot;https://www.pibmguwahati.in/#organization&quot;,
+      &quot;name&quot;: &quot;PIBM Guwahati&quot;,
+      &quot;url&quot;: &quot;https://www.pibmguwahati.in/&quot;,
+      &quot;address&quot;: {
+        &quot;@type&quot;: &quot;PostalAddress&quot;,
+        &quot;addressLocality&quot;: &quot;Guwahati&quot;,
+        &quot;addressRegion&quot;: &quot;Assam&quot;,
+        &quot;addressCountry&quot;: &quot;IN&quot;
+      },
+      &quot;parentOrganization&quot;: {
+        &quot;@type&quot;: &quot;CollegeOrUniversity&quot;,
+        &quot;name&quot;: &quot;Assam Science and Technology University (ASTU)&quot;
+      }
+    },
+    {
+      &quot;@type&quot;: &quot;FAQPage&quot;,
+      &quot;mainEntity&quot;: [
+        {
+          &quot;@type&quot;: &quot;Question&quot;,
+          &quot;name&quot;: &quot;What makes PIBM Guwahati one of the best MBA colleges in Assam?&quot;,
+          &quot;acceptedAnswer&quot;: {
+            &quot;@type&quot;: &quot;Answer&quot;,
+            &quot;text&quot;: &quot;PIBM Guwahati offers an AICTE-approved, ASTU-affiliated 2-year MBA program with 100% LOI at admission, 6 months of advanced training at the Pune campus, dual internships, and strong placement opportunities with 1000+ recruiters.&quot;
+          }
+        },
+        {
+          &quot;@type&quot;: &quot;Question&quot;,
+          &quot;name&quot;: &quot;What is the eligibility criteria for MBA admissions at PIBM Guwahati?&quot;,
+          &quot;acceptedAnswer&quot;: {
+            &quot;@type&quot;: &quot;Answer&quot;,
+            &quot;text&quot;: &quot;Candidates must have a graduation degree from a recognized university and clear PIBM’s selection process.&quot;
+          }
+        },
+        {
+          &quot;@type&quot;: &quot;Question&quot;,
+          &quot;name&quot;: &quot;Does PIBM Guwahati provide placement assistance?&quot;,
+          &quot;acceptedAnswer&quot;: {
+            &quot;@type&quot;: &quot;Answer&quot;,
+            &quot;text&quot;: &quot;Yes, PIBM Guwahati provides assured placement opportunities backed by job-specific training and 1000+ corporate recruiters.&quot;
+          }
+        }
+      ]
+    }
+  ]
+}
+```
+
+---
+
+## Internal Link &amp; Content Expansion Suggestions
+
+1. **Dedicated Program Pages:** Create dedicated sub-pages for specific specializations and link to them directly from the homepage specializations grid.
+2. **Placement Statistics Hub:** Build a dedicated placement landing page listing top recruiters, highest packages, and alumni success stories to capture high-intent search traffic and build E-E-A-T.
+3. **Admissions &amp; Fee Structure Hub:** Create a comprehensive admissions page detailing selection stages and fee breakdown.</pre>
