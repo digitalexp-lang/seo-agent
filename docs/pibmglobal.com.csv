@@ -1,10 +1,11 @@
 ﻿priority,issue,url,developer_fix
-High,Page returns status 0,https://pibmglobal.com/vision-mission.html,"Restore the page or 301 redirect it to the closest live page, then update internal links to it."
 High,Page returns status 500,https://pibmglobal.com/index.aspx,"Restore the page or 301 redirect it to the closest live page, then update internal links to it."
 Medium,Duplicate title,https://pibmglobal.com/,Write a unique <title> that describes only this page.
 Medium,Duplicate meta description,https://pibmglobal.com/,Write a unique meta description for this page.
 Medium,2 H1 headings,https://pibmglobal.com/,Keep exactly one <h1> stating the page topic; change any others to <h2>.
 Medium,0 H1 headings,https://pibmglobal.com/about-us.html,Keep exactly one <h1> stating the page topic; change any others to <h2>.
+Medium,0 H1 headings,https://pibmglobal.com/vision-mission.html,Keep exactly one <h1> stating the page topic; change any others to <h2>.
+Medium,Thin content (under 300 words),https://pibmglobal.com/vision-mission.html,"Review the page. Add useful content, or merge and 301 redirect it if it has no search purpose."
 Medium,0 H1 headings,https://pibmglobal.com/management.html,Keep exactly one <h1> stating the page topic; change any others to <h2>.
 Medium,Duplicate title,https://pibmglobal.com/values-beliefs.html,Write a unique <title> that describes only this page.
 Medium,Meta description missing,https://pibmglobal.com/values-beliefs.html,"Add <meta name=""description"" content=""...""> up to 155 characters with a clear call to action."
@@ -50,6 +51,9 @@ Medium,Duplicate title,https://pibmglobal.com/contact.html,Write a unique <title
 Medium,Meta description missing,https://pibmglobal.com/contact.html,"Add <meta name=""description"" content=""...""> up to 155 characters with a clear call to action."
 Medium,0 H1 headings,https://pibmglobal.com/contact.html,Keep exactly one <h1> stating the page topic; change any others to <h2>.
 Medium,Thin content (under 300 words),https://pibmglobal.com/contact.html,"Review the page. Add useful content, or merge and 301 redirect it if it has no search purpose."
+Medium,Duplicate title,https://pibmglobal.com/index.html,Write a unique <title> that describes only this page.
+Medium,Duplicate meta description,https://pibmglobal.com/index.html,Write a unique meta description for this page.
+Medium,2 H1 headings,https://pibmglobal.com/index.html,Keep exactly one <h1> stating the page topic; change any others to <h2>.
 Medium,Meta description missing,https://pibmglobal.com/california-state-university-chico.html,"Add <meta name=""description"" content=""...""> up to 155 characters with a clear call to action."
 Medium,0 H1 headings,https://pibmglobal.com/california-state-university-chico.html,Keep exactly one <h1> stating the page topic; change any others to <h2>.
 Medium,Meta description missing,https://pibmglobal.com/california-state-university-san-bernardino.html,"Add <meta name=""description"" content=""...""> up to 155 characters with a clear call to action."
@@ -82,12 +86,10 @@ Medium,Duplicate title,https://pibmglobal.com/recruiter.html ,Write a unique <ti
 Medium,Meta description missing,https://pibmglobal.com/recruiter.html ,"Add <meta name=""description"" content=""...""> up to 155 characters with a clear call to action."
 Medium,0 H1 headings,https://pibmglobal.com/recruiter.html ,Keep exactly one <h1> stating the page topic; change any others to <h2>.
 Medium,Thin content (under 300 words),https://pibmglobal.com/recruiter.html ,"Review the page. Add useful content, or merge and 301 redirect it if it has no search purpose."
-Medium,Duplicate title,https://pibmglobal.com/index.html,Write a unique <title> that describes only this page.
-Medium,Duplicate meta description,https://pibmglobal.com/index.html,Write a unique meta description for this page.
-Medium,2 H1 headings,https://pibmglobal.com/index.html,Keep exactly one <h1> stating the page topic; change any others to <h2>.
 Low,Title over 60 characters,https://pibmglobal.com/,"Shorten the <title> to 60 characters or fewer, keeping the main keyword first."
 Low,43 images without alt text,https://pibmglobal.com/,"Add descriptive alt text to content images; use alt="""" for decorative ones."
 Low,8 images without alt text,https://pibmglobal.com/about-us.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
+Low,2 images without alt text,https://pibmglobal.com/vision-mission.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
 Low,9 images without alt text,https://pibmglobal.com/management.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
 Low,4 images without alt text,https://pibmglobal.com/values-beliefs.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
 Low,No JSON-LD schema,https://pibmglobal.com/values-beliefs.html,Add JSON-LD schema that matches the visible content of the page type.
@@ -115,6 +117,8 @@ Low,31 images without alt text,https://pibmglobal.com/recruiter.html,"Add descri
 Low,No JSON-LD schema,https://pibmglobal.com/recruiter.html,Add JSON-LD schema that matches the visible content of the page type.
 Low,1 images without alt text,https://pibmglobal.com/contact.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
 Low,No JSON-LD schema,https://pibmglobal.com/contact.html,Add JSON-LD schema that matches the visible content of the page type.
+Low,Title over 60 characters,https://pibmglobal.com/index.html,"Shorten the <title> to 60 characters or fewer, keeping the main keyword first."
+Low,43 images without alt text,https://pibmglobal.com/index.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
 Low,4 images without alt text,https://pibmglobal.com/california-state-university-chico.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
 Low,4 images without alt text,https://pibmglobal.com/california-state-university-san-bernardino.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
 Low,4 images without alt text,https://pibmglobal.com/cardiff-metropolitan-university-uk.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
@@ -129,5 +133,3 @@ Low,Title over 60 characters,http://pibmglobal.com/admission.html,"Shorten the <
 Low,43 images without alt text,http://pibmglobal.com/admission.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
 Low,31 images without alt text,https://pibmglobal.com/recruiter.html ,"Add descriptive alt text to content images; use alt="""" for decorative ones."
 Low,No JSON-LD schema,https://pibmglobal.com/recruiter.html ,Add JSON-LD schema that matches the visible content of the page type.
-Low,Title over 60 characters,https://pibmglobal.com/index.html,"Shorten the <title> to 60 characters or fewer, keeping the main keyword first."
-Low,43 images without alt text,https://pibmglobal.com/index.html,"Add descriptive alt text to content images; use alt="""" for decorative ones."
